@@ -1,976 +1,2229 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Application Pilote Privé PPL(A) DGAC / EASA | Révisions visuelles + Espace Membre</title>
-  <meta name="description" content="L'application pour réussir le PPL(A) DGAC / EASA. 17,90 € pour l'app, ou l'accès à vie avec 120 contenus dans l'espace membre." />
-  <meta name="keywords" content="application ppl a, ppl a france, dgac pilote prive, easa ppl, theorie ppl a, meteo aviation, navigation vfr, examen theorique ppl dgac, espace membre pilote" />
-  <meta property="og:title" content="Application Pilote Privé – PPL(A) DGAC / EASA" />
-  <meta property="og:description" content="Révisez le PPL(A) dans l'application. Formule à vie : accès permanent + 120 contenus dans l'espace membre." />
-  <meta property="og:image" content="./assets/ppl-studio.webp" />
-  <meta property="og:type" content="website" />
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      Application Pilote Privé PPL(A) DGAC / EASA | Révisions visuelles + Espace
+      Membre
+    </title>
+    <meta
+      name="description"
+      content="L'application pour réussir le PPL(A) DGAC / EASA. 9,90 € pour l'app, ou l'accès à vie avec 120 contenus dans l'espace membre."
+    />
+    <meta
+      name="keywords"
+      content="application ppl a, ppl a france, dgac pilote prive, easa ppl, theorie ppl a, meteo aviation, navigation vfr, examen theorique ppl dgac, espace membre pilote"
+    />
+    <meta
+      property="og:title"
+      content="Application Pilote Privé – PPL(A) DGAC / EASA"
+    />
+    <meta
+      property="og:description"
+      content="Révisez le PPL(A) dans l'application. Formule à vie : accès permanent + 120 contenus dans l'espace membre."
+    />
+    <meta property="og:image" content="./assets/ppl-studio.webp" />
+    <meta property="og:type" content="website" />
 
-  <!-- Google Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
 
-  <link rel="stylesheet" href="./assets/style.css?v=107" />
+    <link rel="stylesheet" href="./assets/style.css?v=118" />
 
-  <!-- Meta Pixel Code -->
-  <script>
-  !function(f,b,e,v,n,t,s)
-  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-  n.queue=[];t=b.createElement(e);t.async=!0;
-  t.src=v;s=b.getElementsByTagName(e)[0];
-  s.parentNode.insertBefore(t,s)}(window, document,'script',
-  'https://connect.facebook.net/en_US/fbevents.js');
-  fbq('init', '1456041956403871');
-  fbq('track', 'PageView');
-  </script>
-  <noscript><img height="1" width="1" style="display:none"
-  src="https://www.facebook.com/tr?id=1456041956403871&ev=PageView&noscript=1"
-  /></noscript>
-  <!-- End Meta Pixel Code -->
+    <!-- Meta Pixel Code -->
+    <script>
+      !(function (f, b, e, v, n, t, s) {
+        if (f.fbq) return;
+        n = f.fbq = function () {
+          n.callMethod
+            ? n.callMethod.apply(n, arguments)
+            : n.queue.push(arguments);
+        };
+        if (!f._fbq) f._fbq = n;
+        n.push = n;
+        n.loaded = !0;
+        n.version = "2.0";
+        n.queue = [];
+        t = b.createElement(e);
+        t.async = !0;
+        t.src = v;
+        s = b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t, s);
+      })(
+        window,
+        document,
+        "script",
+        "https://connect.facebook.net/en_US/fbevents.js",
+      );
+      fbq("init", "1456041956403871");
+      fbq("track", "PageView");
+    </script>
+    <noscript
+      ><img
+        height="1"
+        width="1"
+        style="display: none"
+        src="https://www.facebook.com/tr?id=1456041956403871&ev=PageView&noscript=1"
+    /></noscript>
+    <!-- End Meta Pixel Code -->
 
-  <!-- UTMify (mesmo rastreio da página validada, sem o loader ofuscado) -->
-  <script
-    src="https://cdn.utmify.com.br/scripts/utms/latest.js"
-    data-utmify-prevent-subids
-    async
-    defer
-  ></script>
+    <!-- UTMify (mesmo rastreio da página validada, sem o loader ofuscado) -->
+    <script
+      src="https://cdn.utmify.com.br/scripts/utms/latest.js"
+      data-utmify-prevent-subids
+      async
+      defer
+    ></script>
 
-  <!--
+    <!--
     CHECKOUT — troque estes dois links pelas ofertas novas da Hotmart.
     Não use as ofertas antigas: off=ok3voyqg (8 €) nem off=pzuvhem4 (14,90 €).
-    Plano Application ........ 17,90 €
-    Plano Accès à vie ........ 27,90 €  (10 € a mais; altere o preço no HTML se quiser outro teste)
+    Plano Application ........ 9,90 €
+    Plano Accès à vie ........ 19,90 €  (10 € a mais; altere o preço no HTML se quiser outro teste)
   -->
-  <script>
-    window.CHECKOUT_APP = "https://pay.hotmart.com/M107864005O?checkoutMode=10";
-    window.CHECKOUT_VIE = "https://pay.hotmart.com/M107864005O?checkoutMode=10";
-    document.addEventListener("DOMContentLoaded", function () {
-      document.querySelectorAll("[data-checkout]").forEach(function (el) {
-        var key = el.getAttribute("data-checkout") === "vie" ? window.CHECKOUT_VIE : window.CHECKOUT_APP;
-        if (key) el.setAttribute("href", key);
+    <script>
+      window.CHECKOUT_APP =
+        "https://pay.hotmart.com/M107864005O?checkoutMode=10";
+      window.CHECKOUT_VIE =
+        "https://pay.hotmart.com/M107864005O?checkoutMode=10";
+      document.addEventListener("DOMContentLoaded", function () {
+        document.querySelectorAll("[data-checkout]").forEach(function (el) {
+          var key =
+            el.getAttribute("data-checkout") === "vie"
+              ? window.CHECKOUT_VIE
+              : window.CHECKOUT_APP;
+          if (key) el.setAttribute("href", key);
+        });
       });
-    });
-  </script>
-
-</head>
-<body>
-  <!-- TOP RED TICKER BAR -->
-  <div class="top-ticker-bar">
-    <div id="countdown-timer" class="countdown-ticker-inner">
-      <span class="ticker-fire">💥</span>
-      <span class="ticker-title">CETTE OFFRE SPÉCIALE EXPIRE DANS :</span>
-      <span class="ticker-timer-box">
-        <span id="timer-display">14:56</span>
-      </span>
+    </script>
+  </head>
+  <body>
+    <!-- TOP RED TICKER BAR -->
+    <div class="top-ticker-bar">
+      <div id="countdown-timer" class="countdown-ticker-inner">
+        <span class="ticker-fire">💥</span>
+        <span class="ticker-title">CETTE OFFRE SPÉCIALE EXPIRE DANS :</span>
+        <span class="ticker-timer-box">
+          <span id="timer-display">14:56</span>
+        </span>
+      </div>
     </div>
-  </div>
-  <script>
-    (function() {
-      var duration = 15 * 60;
-      var startTimeKey = 'offer_countdown_start_time';
-      var now = Math.floor(Date.now() / 1000);
-      var savedStartTime = localStorage.getItem(startTimeKey);
-      if (!savedStartTime) {
-        localStorage.setItem(startTimeKey, now);
-        savedStartTime = now;
-      }
-      var elapsed = now - parseInt(savedStartTime, 10);
-      var remaining = duration - elapsed;
-      if (remaining <= 0) {
-        localStorage.setItem(startTimeKey, now);
-        remaining = duration;
-      }
-      var display = document.getElementById('timer-display');
-      function updateTimer() {
-        var minutes = Math.floor(remaining / 60);
-        var seconds = remaining % 60;
-        minutes = minutes < 10 ? '0' + minutes : minutes;
-        seconds = seconds < 10 ? '0' + seconds : seconds;
-        if (display) {
-          display.textContent = minutes + ':' + seconds;
+    <script>
+      (function () {
+        var duration = 15 * 60;
+        var startTimeKey = "offer_countdown_start_time";
+        var now = Math.floor(Date.now() / 1000);
+        var savedStartTime = localStorage.getItem(startTimeKey);
+        if (!savedStartTime) {
+          localStorage.setItem(startTimeKey, now);
+          savedStartTime = now;
         }
-        var displayDigits = document.getElementById('timerDigits');
-        if (displayDigits) {
-          displayDigits.textContent = '00:' + minutes + ':' + seconds;
-        }
+        var elapsed = now - parseInt(savedStartTime, 10);
+        var remaining = duration - elapsed;
         if (remaining <= 0) {
-          clearInterval(interval);
-        } else {
-          remaining--;
+          localStorage.setItem(startTimeKey, now);
+          remaining = duration;
         }
-      }
-      updateTimer();
-      var interval = setInterval(updateTimer, 1000);
-      
-      // Dynamic Date
-      var dateDisplay = document.getElementById('current-date-display');
-      if (dateDisplay) {
-        var options = { month: 'long', day: 'numeric', year: 'numeric' };
-        dateDisplay.textContent = new Date().toLocaleDateString('fr-FR', options);
-      }
-    })();
-  </script>
+        var display = document.getElementById("timer-display");
+        function updateTimer() {
+          var minutes = Math.floor(remaining / 60);
+          var seconds = remaining % 60;
+          minutes = minutes < 10 ? "0" + minutes : minutes;
+          seconds = seconds < 10 ? "0" + seconds : seconds;
+          if (display) {
+            display.textContent = minutes + ":" + seconds;
+          }
+          var displayDigits = document.getElementById("timerDigits");
+          if (displayDigits) {
+            displayDigits.textContent = "00:" + minutes + ":" + seconds;
+          }
+          if (remaining <= 0) {
+            clearInterval(interval);
+          } else {
+            remaining--;
+          }
+        }
+        updateTimer();
+        var interval = setInterval(updateTimer, 1000);
 
+        // Dynamic Date
+        var dateDisplay = document.getElementById("current-date-display");
+        if (dateDisplay) {
+          var options = { month: "long", day: "numeric", year: "numeric" };
+          dateDisplay.textContent = new Date().toLocaleDateString(
+            "fr-FR",
+            options,
+          );
+        }
+      })();
+    </script>
 
-
-  <!-- HERO SECTION -->
-  <header class="hero">
-    <div class="hero-glow-bg"></div>
-    <div class="container">
-      <div class="hero-content">
-        <!-- TOP EYEBROW -->
-        <div class="hero-eyebrow-container">
-          <span class="hero-eyebrow-badge">
-            <span class="eyebrow-kart-icon">✈️</span>
-            <span class="eyebrow-text">APPRENEZ L'AVIATION DE FAÇON VISUELLE : MAÎTRISEZ LES CONNAISSANCES CLÉS DE VOTRE FORMATION</span>
-          </span>
-        </div>
-
-        <!-- HERO HEADLINE GROUP -->
-        <div class="hero-headline-group">
-          <!-- RACING BADGE -->
-          <div class="atlas-racing-badge-wrapper">
-            <div class="atlas-racing-badge">
-              <span class="racing-flag-mini">✈️</span>
-              <span class="atlas-badge-text">L'APPLICATION</span>
-              <span class="racing-flag-mini">✈️</span>
-            </div>
+    <!-- HERO SECTION -->
+    <header class="hero">
+      <div class="hero-glow-bg"></div>
+      <div class="container">
+        <div class="hero-content">
+          <!-- TOP EYEBROW -->
+          <div class="hero-eyebrow-container">
+            <span class="hero-eyebrow-badge">
+              <span class="eyebrow-kart-icon">✈️</span>
+              <span class="eyebrow-text"
+                >APPRENEZ L'AVIATION DE FAÇON VISUELLE : MAÎTRISEZ LES
+                CONNAISSANCES CLÉS DE VOTRE FORMATION</span
+              >
+            </span>
           </div>
 
-          <!-- MAIN HEADLINE -->
-          <h1 class="hero-headline">
-            <span class="headline-line-1">
-              <span class="title-word-top">PILOTE PRIVÉ</span>
-              <span class="title-word-bottom"><span class="title-dash-left"> – </span>PPL(A) DGAC / EASA<span class="title-dash-right"> –</span></span>
-            </span>
-            <span class="headline-line-2">
-              <span class="headline-kart-accent">
-                <span class="accent-group-1">Examen Théorique</span>
-                <span class="accent-sep">•</span>
-                <span class="accent-group-2"><span class="accent-bullet-mob">• </span>Briefings • Test en Vol<span class="accent-bullet-mob"> •</span></span>
+          <!-- HERO HEADLINE GROUP -->
+          <div class="hero-headline-group">
+            <!-- RACING BADGE -->
+            <div class="atlas-racing-badge-wrapper">
+              <div class="atlas-racing-badge">
+                <span class="racing-flag-mini">✈️</span>
+                <span class="atlas-badge-text">L'APPLICATION</span>
+                <span class="racing-flag-mini">✈️</span>
+              </div>
+            </div>
+
+            <!-- MAIN HEADLINE -->
+            <h1 class="hero-headline">
+              <span class="headline-line-1">
+                <span class="title-word-top">PILOTE PRIVÉ</span>
+                <span class="title-word-bottom"
+                  ><span class="title-dash-left"> – </span>PPL(A) DGAC /
+                  EASA<span class="title-dash-right"> –</span></span
+                >
               </span>
-            </span>
-          </h1>
+              <span class="headline-line-2">
+                <span class="headline-kart-accent">
+                  <span class="accent-group-1">Examen Théorique</span>
+                  <span class="accent-sep">•</span>
+                  <span class="accent-group-2"
+                    ><span class="accent-bullet-mob">• </span>Briefings • Test
+                    en Vol<span class="accent-bullet-mob"> •</span></span
+                  >
+                </span>
+              </span>
+            </h1>
 
-          <!-- RACING STRIPES ACCENT -->
-          <div class="hero-racing-accent-stripes">
-            <span class="stripe stripe-yellow"></span>
-            <span class="stripe stripe-navy"></span>
-            <span class="stripe stripe-blue"></span>
+            <!-- RACING STRIPES ACCENT -->
+            <div class="hero-racing-accent-stripes">
+              <span class="stripe stripe-yellow"></span>
+              <span class="stripe stripe-navy"></span>
+              <span class="stripe stripe-blue"></span>
+            </div>
           </div>
         </div>
       </div>
-    </div>
 
-    <!-- Vidéo de présentation -->
-    <div style="width: min(calc(100% - 28px), 850px); margin: 10px auto 20px; border-radius: 12px; overflow: hidden; box-shadow: 0 2px 5px rgba(15, 23, 42, 0.08), 0 10px 26px -8px rgba(15, 23, 42, 0.22);">
-      <vturb-smartplayer id="vid-6b112516b95290fda8031652" style="display: block; margin: 0 auto; width: 100%;">
-        <div class="vturb-player-placeholder" style="position: relative; width: 100%; padding: 56.25% 0 0; z-index: 0; background-color: black;"></div>
-      </vturb-smartplayer>
-      <script>
-        (function () {
-          var player = document.createElement("script");
-          player.src = "https://scripts.converteai.net/dc48fe73-939d-4d32-bf2c-75ca9dd217e2/players/6b112516b95290fda8031652/v4/player.js";
-          player.async = true;
-          document.head.appendChild(player);
-        })();
-      </script>
-    </div>
+      <!-- Vidéo de présentation -->
+      <div
+        style="
+          width: min(calc(100% - 28px), 850px);
+          margin: 10px auto 20px;
+          border-radius: 12px;
+          overflow: hidden;
+          box-shadow:
+            0 2px 5px rgba(15, 23, 42, 0.08),
+            0 10px 26px -8px rgba(15, 23, 42, 0.22);
+        "
+      >
+        <vturb-smartplayer
+          id="vid-6b112516b95290fda8031652"
+          style="display: block; margin: 0 auto; width: 100%"
+        >
+          <div
+            class="vturb-player-placeholder"
+            style="
+              position: relative;
+              width: 100%;
+              padding: 56.25% 0 0;
+              z-index: 0;
+              background-color: black;
+            "
+          ></div>
+        </vturb-smartplayer>
+        <script>
+          (function () {
+            var player = document.createElement("script");
+            player.src =
+              "https://scripts.converteai.net/dc48fe73-939d-4d32-bf2c-75ca9dd217e2/players/6b112516b95290fda8031652/v4/player.js";
+            player.async = true;
+            document.head.appendChild(player);
+          })();
+        </script>
+      </div>
 
-    <div class="container">
-      <!-- CTA BUTTON & PROOF -->
-      <p class="hero-subheadline" style="margin-top: 24px; margin-bottom: 24px;">
-        Maîtrisez les connaissances indispensables pour réussir votre formation de Pilote Privé PPL(A) DGAC / EASA avec une <strong>application claire, visuelle et toujours dans votre poche</strong>. Révisez <strong>l'Aérodynamique, la Météorologie, la Navigation VFR, les Instruments, les Espaces Aériens, la Réglementation, le Devis de Masse &amp; Centrage, et bien plus encore</strong> — et, avec la formule à vie, débloquez les <strong>120 contenus de l'espace membre</strong>.
-      </p>
-      <div class="hero-cta-wrapper" style="margin-top: 0; margin-bottom: 0;">
-        <a href="#oferta" class="btn-green-cta">
-          <span>OBTENIR L'APPLICATION MAINTENANT ↓</span>
-        </a>
+      <div class="container">
+        <!-- CTA BUTTON & PROOF -->
+        <p
+          class="hero-subheadline"
+          style="margin-top: 24px; margin-bottom: 24px"
+        >
+          Maîtrisez les connaissances indispensables pour réussir votre
+          formation de Pilote Privé PPL(A) DGAC / EASA avec une
+          <strong
+            >application claire, visuelle et toujours dans votre poche</strong
+          >. Révisez
+          <strong
+            >l'Aérodynamique, la Météorologie, la Navigation VFR, les
+            Instruments, les Espaces Aériens, la Réglementation, le Devis de
+            Masse &amp; Centrage, et bien plus encore</strong
+          >
+          — et, avec la formule à vie, débloquez les
+          <strong>120 contenus de l'espace membre</strong>.
+        </p>
+        <div class="hero-cta-wrapper" style="margin-top: 0; margin-bottom: 0">
+          <a href="#oferta" class="btn-green-cta">
+            <span>OBTENIR L'APPLICATION MAINTENANT ↓</span>
+          </a>
 
-        <div class="hero-social-proof">
-          <div class="proof-row">
-            <div class="stars-inline">★★★★★</div>
-            <div class="proof-text">Plus de 3 000 élèves-pilotes et passionnés d'aviation révisent déjà avec cette méthode</div>
+          <div class="hero-social-proof">
+            <div class="proof-row">
+              <div class="stars-inline">★★★★★</div>
+              <div class="proof-text">
+                Plus de 3 000 élèves-pilotes et passionnés d'aviation révisent
+                déjà avec cette méthode
+              </div>
+            </div>
+            <div class="proof-bullets-row">
+              🔒 Paiement 100% Sécurisé · Garantie 7 Jours Satisfait ou
+              Remboursé · Accès à Vie
+            </div>
           </div>
-          <div class="proof-bullets-row">
-            🔒 Paiement 100% Sécurisé · Garantie 7 Jours Satisfait ou Remboursé · Accès à Vie
-          </div>
         </div>
       </div>
-    </div>
-  </header>
+    </header>
 
-  <!-- MATERIAL PREVIEW -->
-  <section class="section-padding previa-section" id="previa">
-    <div class="container text-center">
-      <span class="section-badge badge-gold" style="background: rgba(2, 132, 199, 0.08); color: #0284c7; border-color: rgba(2, 132, 199, 0.25);">
-        ✈️ APERÇU DU CONTENU & EXTRAITS
-      </span>
-      <h2 class="section-title">Découvrez l'Intérieur de l'Application</h2>
-      <p class="section-subtitle">
-        Parcourez les écrans de l'application : météo, navigation, instruments et réglementation. La formule à vie ouvre l'espace membre, avec 120 leçons classées sur l'Aérodynamique, la Météorologie, la Navigation VFR, les Instruments, la Masse &amp; Centrage et la Réglementation SERA / EASA.
-      </p>
-    </div>
-
-    <!-- Horizontal Carousel Container -->
-    <div class="previa-carousel-wrapper">
-      <div class="previa-track" id="previaTrack">
-        <div class="previa-card-item"><img src="./assets/bibliotheque.webp" width="840" height="720" alt="Accueil de la bibliothèque" loading="lazy" decoding="async" /></div>
-        <div class="previa-card-item"><img src="./assets/meteo.webp" width="840" height="720" alt="Extrait du guide pratique METAR et TAF" loading="lazy" decoding="async" /></div>
-        <div class="previa-card-item"><img src="./assets/navigation.webp" width="840" height="720" alt="Fiche de calcul du cap, de la dérive, du temps et de la vitesse sol" loading="lazy" decoding="async" /></div>
-        <div class="previa-card-item"><img src="./assets/questions.webp" width="840" height="720" alt="Question à choix multiple dans Plan de vol" loading="lazy" decoding="async" /></div>
-        <div class="previa-card-item"><img src="./assets/instruments.webp" width="840" height="720" alt="Fiche illustrée sur les instruments de vol" loading="lazy" decoding="async" /></div>
-        <div class="previa-card-item"><img src="./assets/collection.webp" width="840" height="720" alt="Modules classés par matière" loading="lazy" decoding="async" /></div>
-        <div class="previa-card-item"><img src="./assets/simulation.webp" width="840" height="720" alt="Choix d’une simulation d’examen" loading="lazy" decoding="async" /></div>
-        <div class="previa-card-item"><img src="./assets/progression.webp" width="840" height="720" alt="Suivi des modules et des points de progression" loading="lazy" decoding="async" /></div>
-        <div class="previa-card-item"><img src="./assets/bibliotheque.webp" width="840" height="720" alt="Accueil de la bibliothèque" loading="lazy" decoding="async" /></div>
-        <div class="previa-card-item"><img src="./assets/meteo.webp" width="840" height="720" alt="Extrait du guide pratique METAR et TAF" loading="lazy" decoding="async" /></div>
-        <div class="previa-card-item"><img src="./assets/navigation.webp" width="840" height="720" alt="Fiche de calcul du cap, de la dérive, du temps et de la vitesse sol" loading="lazy" decoding="async" /></div>
-        <div class="previa-card-item"><img src="./assets/questions.webp" width="840" height="720" alt="Question à choix multiple dans Plan de vol" loading="lazy" decoding="async" /></div>
-        <div class="previa-card-item"><img src="./assets/instruments.webp" width="840" height="720" alt="Fiche illustrée sur les instruments de vol" loading="lazy" decoding="async" /></div>
-        <div class="previa-card-item"><img src="./assets/collection.webp" width="840" height="720" alt="Modules classés par matière" loading="lazy" decoding="async" /></div>
-        <div class="previa-card-item"><img src="./assets/simulation.webp" width="840" height="720" alt="Choix d’une simulation d’examen" loading="lazy" decoding="async" /></div>
-        <div class="previa-card-item"><img src="./assets/progression.webp" width="840" height="720" alt="Suivi des modules et des points de progression" loading="lazy" decoding="async" /></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- DORES SECTION -->
-  <section class="section-padding dores-section">
-    <div class="container">
-      <h2 class="section-title">🚨 Rencontrez-vous ces difficultés durant votre formation théorique et pratique ?</h2>
-      <p class="section-subtitle">Assimiler la théorie du PPL avec une clarté absolue est la <strong>première étape indispensable</strong> pour <strong>voler en toute sérénité et rentabiliser chaque heure de vol.</strong></p>
-
-      <div class="dores-grid">
-        <div class="dor-card">
-          <span class="dor-icon">✕</span>
-          <p class="dor-text">Bloquer sur les calculs de navigation VFR (route vraie, dérive, déclinaison magnétique, vitesse sol, facteur de base et lecture de carte OACI 1:500 000).</p>
-        </div>
-
-        <div class="dor-card">
-          <span class="dor-icon">✕</span>
-          <p class="dor-text">Se sentir dépassé par le décodage des messages météo (METAR, SPECI, TAF) ou la compréhension des masses d'air, fronts froids/chauds, types de nuages et gradients thermiques.</p>
-        </div>
-
-        <div class="dor-card">
-          <span class="dor-icon">✕</span>
-          <p class="dor-text">S'embrouiller dans la classification des espaces aériens (Classes A, B, C, D, E, G), les hauteurs et minima VFR, les règles de priorité et la réglementation SERA / Part-FCL / Part-NCO.</p>
-        </div>
-
-        <div class="dor-card">
-          <span class="dor-icon">✕</span>
-          <p class="dor-text">Se noyer dans des manuels théoriques de plus de 600 pages et refermer les chapitres avec le sentiment frustrant de n'avoir retenu aucun point essentiel.</p>
-        </div>
-
-        <div class="dor-card">
-          <span class="dor-icon">✕</span>
-          <p class="dor-text">Ressentir une surcharge mentale et un manque de confiance avant les séances de briefing, les examens théoriques DGAC ou le test en vol avec l'examinateur.</p>
-        </div>
-      </div>
-
-      <div class="solution-box-custom" style="text-align: center; margin-top: 32px; font-size: 1.15rem; color: #135f7e; font-weight: 600; line-height: 1.5;">
-        <strong>→ L'application Pilote Privé – PPL(A) DGAC / EASA</strong> a été conçue pour simplifier chaque concept aéronautique clé. La formule à vie ajoute les 120 contenus de l'espace membre : des révisions ultra-rapides et une mémorisation maximale en quelques minutes.
-      </div>
-    </div>
-  </section>
-
-
-
-  <!-- VISUAL LIBRARY MULTI-CAROUSEL SECTION -->
-  <section class="section-padding biblioteca-section" id="biblioteca">
-    <div class="container text-center">
-      <span class="section-badge badge-gold" style="background: rgba(2, 132, 199, 0.12); color: #0284c7; border-color: rgba(2, 132, 199, 0.3);">
-        ESPACE MEMBRE · 120 CONTENUS
-      </span>
-      <h2 class="section-title" style="color: var(--white);">
-        Explorez les <span style="color: #38bdf8;">120 Contenus</span> de l'Espace Membre
-      </h2>
-      <p class="section-subtitle" style="color: var(--gray-300);">
-        Le même programme visuel, organisé dans votre espace membre et classé par matière. Consultable dans l'application, sur smartphone, tablette ou ordinateur — inclus uniquement avec l'accès à vie.
-      </p>
-    </div>
-
-    <!-- Multi-Row Carousels (1 Clockwise, 1 Counter-Clockwise) -->
-    <div class="multi-carousel-container">
-      <div class="multi-carousel-wrapper">
-        <div class="multi-track track-clockwise">
-          <div class="multi-card"><img src="./assets/fiche-regles.webp" width="680" height="551" alt="Extrait de la fiche : Règles de vol VFR" loading="lazy" decoding="async" /></div>
-          <div class="multi-card"><img src="./assets/fiche-espaces.webp" width="680" height="551" alt="Extrait de la fiche : Espaces aériens" loading="lazy" decoding="async" /></div>
-          <div class="multi-card"><img src="./assets/fiche-forces.webp" width="680" height="551" alt="Extrait de la fiche : Les quatre forces" loading="lazy" decoding="async" /></div>
-          <div class="multi-card"><img src="./assets/fiche-decrochage.webp" width="680" height="551" alt="Extrait de la fiche : Décrochage et vrille" loading="lazy" decoding="async" /></div>
-          <div class="multi-card"><img src="./assets/fiche-meteo-pression.webp" width="680" height="551" alt="Extrait de la fiche : Pression atmosphérique" loading="lazy" decoding="async" /></div>
-          <div class="multi-card"><img src="./assets/fiche-centrage.webp" width="680" height="551" alt="Extrait de la fiche : Masse et centrage" loading="lazy" decoding="async" /></div>
-          <div class="multi-card"><img src="./assets/fiche-regles.webp" width="680" height="551" alt="Extrait de la fiche : Règles de vol VFR" loading="lazy" decoding="async" /></div>
-          <div class="multi-card"><img src="./assets/fiche-espaces.webp" width="680" height="551" alt="Extrait de la fiche : Espaces aériens" loading="lazy" decoding="async" /></div>
-          <div class="multi-card"><img src="./assets/fiche-forces.webp" width="680" height="551" alt="Extrait de la fiche : Les quatre forces" loading="lazy" decoding="async" /></div>
-          <div class="multi-card"><img src="./assets/fiche-decrochage.webp" width="680" height="551" alt="Extrait de la fiche : Décrochage et vrille" loading="lazy" decoding="async" /></div>
-          <div class="multi-card"><img src="./assets/fiche-meteo-pression.webp" width="680" height="551" alt="Extrait de la fiche : Pression atmosphérique" loading="lazy" decoding="async" /></div>
-          <div class="multi-card"><img src="./assets/fiche-centrage.webp" width="680" height="551" alt="Extrait de la fiche : Masse et centrage" loading="lazy" decoding="async" /></div>
-        </div>
-      </div>
-      <div class="multi-carousel-wrapper">
-        <div class="multi-track track-counter-clockwise">
-          <div class="multi-card"><img src="./assets/fiche-derive.webp" width="680" height="551" alt="Extrait de la fiche : Cap, route et dérive" loading="lazy" decoding="async" /></div>
-          <div class="multi-card"><img src="./assets/fiche-pitot.webp" width="680" height="551" alt="Extrait de la fiche : Circuit Pitot-statique" loading="lazy" decoding="async" /></div>
-          <div class="multi-card"><img src="./assets/fiche-facteurs.webp" width="680" height="551" alt="Extrait de la fiche : Facteurs humains" loading="lazy" decoding="async" /></div>
-          <div class="multi-card"><img src="./assets/fiche-performances.webp" width="680" height="551" alt="Extrait de la fiche : Performances au décollage" loading="lazy" decoding="async" /></div>
-          <div class="multi-card"><img src="./assets/fiche-aerodrome.webp" width="680" height="551" alt="Extrait de la fiche : Carte VAC" loading="lazy" decoding="async" /></div>
-          <div class="multi-card"><img src="./assets/fiche-position.webp" width="680" height="551" alt="Extrait de la fiche : Se recaler en vol" loading="lazy" decoding="async" /></div>
-          <div class="multi-card"><img src="./assets/fiche-derive.webp" width="680" height="551" alt="Extrait de la fiche : Cap, route et dérive" loading="lazy" decoding="async" /></div>
-          <div class="multi-card"><img src="./assets/fiche-pitot.webp" width="680" height="551" alt="Extrait de la fiche : Circuit Pitot-statique" loading="lazy" decoding="async" /></div>
-          <div class="multi-card"><img src="./assets/fiche-facteurs.webp" width="680" height="551" alt="Extrait de la fiche : Facteurs humains" loading="lazy" decoding="async" /></div>
-          <div class="multi-card"><img src="./assets/fiche-performances.webp" width="680" height="551" alt="Extrait de la fiche : Performances au décollage" loading="lazy" decoding="async" /></div>
-          <div class="multi-card"><img src="./assets/fiche-aerodrome.webp" width="680" height="551" alt="Extrait de la fiche : Carte VAC" loading="lazy" decoding="async" /></div>
-          <div class="multi-card"><img src="./assets/fiche-position.webp" width="680" height="551" alt="Extrait de la fiche : Se recaler en vol" loading="lazy" decoding="async" /></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-<!-- COMPARISON SECTION -->
-<section class="section-padding rotina-section" id="rotina">
-  <div class="container">
-    <div class="text-center" style="margin-bottom: 40px;">
-      <span class="rotina-badge">CONSTATEZ LA DIFFÉRENCE</span>
-      <h2 class="rotina-title">Comment Cela Transforme Vos Révisions <span class="highlight-blue">dans la Pratique :</span></h2>
-      <p class="rotina-subtitle">
-        Comparez la frustration d'ingurgiter des manuels théoriques denses et monotones avec l'efficacité de l'application et des contenus visuels à haute rétention.
-      </p>
-    </div>
-
-    <div class="rotina-comparison-card">
-      <!-- Item 1 -->
-      <div class="comparison-row row-decline">
-        <div class="comparison-icon icon-cross">❌</div>
-        <div class="comparison-text">
-          Passer des heures à lire des pages austères sans retenir la réglementation, les codes METAR ou les formules de navigation.
-        </div>
-      </div>
-
-      <!-- Item 2 -->
-      <div class="comparison-row row-accept">
-        <div class="comparison-icon icon-check">✔</div>
-        <div class="comparison-text">
-          Réviser les concepts clés en quelques minutes dans l'application, avec des écrans clairs, des codes couleurs et des leçons courtes.
-        </div>
-      </div>
-
-      <!-- Item 3 -->
-      <div class="comparison-row row-decline">
-        <div class="comparison-icon icon-cross">❌</div>
-        <div class="comparison-text">
-          Hésiter constamment sur les QCM théoriques DGAC à cause d'une mémoire floue et de notions trop abstraites.
-        </div>
-      </div>
-
-      <!-- Item 4 -->
-      <div class="comparison-row row-accept">
-        <div class="comparison-icon icon-check">✔</div>
-        <div class="comparison-text">
-          Retrouver dans l'application des explications visuelles limpides sur la mécanique du vol, les axes de rotation, la stabilité, le centrage et les systèmes moteurs.
-        </div>
-      </div>
-
-      <!-- Item 5 -->
-      <div class="comparison-row row-decline">
-        <div class="comparison-icon icon-cross">❌</div>
-        <div class="comparison-text">
-          Accumuler la fatigue mentale et le doute avant chaque briefing instructeur, contrôle d'étape et test en vol.
-        </div>
-      </div>
-
-      <!-- Item 6 -->
-      <div class="comparison-row row-accept">
-        <div class="comparison-icon icon-check">✔</div>
-        <div class="comparison-text">
-          Avoir l'application dans la poche, et — avec l'accès à vie — les 120 contenus de l'espace membre prêts à être consultés n'importe où et n'importe quand.
-        </div>
-      </div>
-    </div>
-
-    <!-- CTA Button for Rotina Section -->
-    <div style="margin-top: 40px; text-align: center;">
-      <a href="#oferta" class="btn-green-cta" style="display: inline-block; width: auto; max-width: 100%; padding: 18px 40px; font-size: 1.15rem;">
-        JE VEUX BOOSTER MES RÉVISIONS AÉRONAUTIQUES ↓
-      </a>
-      <div class="rotina-security-text">
-        🔒 Paiement 100% Sécurisé · Garantie 7 Jours Satisfait ou Remboursé · Accès Immédiat à Vie
-      </div>
-    </div>
-  </div>
-</section>
-
-
-  <!-- WHAT YOU GET SECTION -->
-  <section class="section-padding recebe-section" id="recebe">
-    <div class="container">
-      <div class="text-center" style="margin-bottom: 50px;">
-        <h2 class="section-title" style="color: #0F172A; font-size: 2.4rem; margin-bottom: 12px; font-weight: 800; text-align: center;">Ce Que Vous <span style="color: #0284c7;">Recevez</span></h2>
-        <p class="section-subtitle" style="color: #475569; font-size: 1.15rem; max-width: 650px; margin: 0 auto; line-height: 1.5; font-weight: 400; text-align: center;">
-          <strong style="color: #0f172a; font-weight: 800;">L'application Pilote Privé – PPL(A) DGAC / EASA</strong>. Avec la formule à vie : <strong style="color: #0f172a; font-weight: 800;">accès permanent + 120 leçons dans l'espace membre + 4 modules bonus</strong>.
+    <!-- MATERIAL PREVIEW -->
+    <section class="section-padding previa-section" id="previa">
+      <div class="container text-center">
+        <span
+          class="section-badge badge-gold"
+          style="
+            background: rgba(2, 132, 199, 0.08);
+            color: #0284c7;
+            border-color: rgba(2, 132, 199, 0.25);
+          "
+        >
+          ✈️ APERÇU DU CONTENU & EXTRAITS
+        </span>
+        <h2 class="section-title">Découvrez l'Intérieur de l'Application</h2>
+        <p class="section-subtitle">
+          Parcourez les écrans de l'application : météo, navigation, instruments
+          et réglementation. La formule à vie ouvre l'espace membre, avec 120
+          leçons classées sur l'Aérodynamique, la Météorologie, la Navigation
+          VFR, les Instruments, la Masse &amp; Centrage et la Réglementation
+          SERA / EASA.
         </p>
       </div>
 
-      <!-- CENTERED MOCKUP BOX -->
-      <div class="recebe-mockup-wrapper-centered">
-        <img src="./assets/dans-application.webp" width="1440" height="860" alt="Une fiche illustrée et son quiz dans l’application Plan de vol" class="recebe-mockup-centered-img" loading="lazy" decoding="async" />
+      <!-- Horizontal Carousel Container -->
+      <div class="previa-carousel-wrapper">
+        <div class="previa-track" id="previaTrack">
+          <div class="previa-card-item">
+            <img
+              src="./assets/bibliotheque.webp"
+              width="840"
+              height="720"
+              alt="Accueil de la bibliothèque"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div class="previa-card-item">
+            <img
+              src="./assets/meteo.webp"
+              width="840"
+              height="720"
+              alt="Extrait du guide pratique METAR et TAF"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div class="previa-card-item">
+            <img
+              src="./assets/navigation.webp"
+              width="840"
+              height="720"
+              alt="Fiche de calcul du cap, de la dérive, du temps et de la vitesse sol"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div class="previa-card-item">
+            <img
+              src="./assets/questions.webp"
+              width="840"
+              height="720"
+              alt="Question à choix multiple dans Plan de vol"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div class="previa-card-item">
+            <img
+              src="./assets/instruments.webp"
+              width="840"
+              height="720"
+              alt="Fiche illustrée sur les instruments de vol"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div class="previa-card-item">
+            <img
+              src="./assets/collection.webp"
+              width="840"
+              height="720"
+              alt="Modules classés par matière"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div class="previa-card-item">
+            <img
+              src="./assets/simulation.webp"
+              width="840"
+              height="720"
+              alt="Choix d’une simulation d’examen"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div class="previa-card-item">
+            <img
+              src="./assets/progression.webp"
+              width="840"
+              height="720"
+              alt="Suivi des modules et des points de progression"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div class="previa-card-item">
+            <img
+              src="./assets/bibliotheque.webp"
+              width="840"
+              height="720"
+              alt="Accueil de la bibliothèque"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div class="previa-card-item">
+            <img
+              src="./assets/meteo.webp"
+              width="840"
+              height="720"
+              alt="Extrait du guide pratique METAR et TAF"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div class="previa-card-item">
+            <img
+              src="./assets/navigation.webp"
+              width="840"
+              height="720"
+              alt="Fiche de calcul du cap, de la dérive, du temps et de la vitesse sol"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div class="previa-card-item">
+            <img
+              src="./assets/questions.webp"
+              width="840"
+              height="720"
+              alt="Question à choix multiple dans Plan de vol"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div class="previa-card-item">
+            <img
+              src="./assets/instruments.webp"
+              width="840"
+              height="720"
+              alt="Fiche illustrée sur les instruments de vol"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div class="previa-card-item">
+            <img
+              src="./assets/collection.webp"
+              width="840"
+              height="720"
+              alt="Modules classés par matière"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div class="previa-card-item">
+            <img
+              src="./assets/simulation.webp"
+              width="840"
+              height="720"
+              alt="Choix d’une simulation d’examen"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div class="previa-card-item">
+            <img
+              src="./assets/progression.webp"
+              width="840"
+              height="720"
+              alt="Suivi des modules et des points de progression"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+        </div>
       </div>
+    </section>
 
-      <!-- BLUE VITALICIO BADGE -->
-      <div class="recebe-badge-row">
-        <span class="recebe-badge-vitalicio">🟢 DISPONIBLE MAINTENANT : APPLICATION + ACCÈS IMMÉDIAT</span>
+    <!-- DORES SECTION -->
+    <section class="section-padding dores-section">
+      <div class="container">
+        <h2 class="section-title">
+          🚨 Rencontrez-vous ces difficultés durant votre formation théorique et
+          pratique ?
+        </h2>
+        <p class="section-subtitle">
+          Assimiler la théorie du PPL avec une clarté absolue est la
+          <strong>première étape indispensable</strong> pour
+          <strong
+            >voler en toute sérénité et rentabiliser chaque heure de
+            vol.</strong
+          >
+        </p>
+
+        <div class="dores-grid">
+          <div class="dor-card">
+            <span class="dor-icon">✕</span>
+            <p class="dor-text">
+              Bloquer sur les calculs de navigation VFR (route vraie, dérive,
+              déclinaison magnétique, vitesse sol, facteur de base et lecture de
+              carte OACI 1:500 000).
+            </p>
+          </div>
+
+          <div class="dor-card">
+            <span class="dor-icon">✕</span>
+            <p class="dor-text">
+              Se sentir dépassé par le décodage des messages météo (METAR,
+              SPECI, TAF) ou la compréhension des masses d'air, fronts
+              froids/chauds, types de nuages et gradients thermiques.
+            </p>
+          </div>
+
+          <div class="dor-card">
+            <span class="dor-icon">✕</span>
+            <p class="dor-text">
+              S'embrouiller dans la classification des espaces aériens (Classes
+              A, B, C, D, E, G), les hauteurs et minima VFR, les règles de
+              priorité et la réglementation SERA / Part-FCL / Part-NCO.
+            </p>
+          </div>
+
+          <div class="dor-card">
+            <span class="dor-icon">✕</span>
+            <p class="dor-text">
+              Se noyer dans des manuels théoriques de plus de 600 pages et
+              refermer les chapitres avec le sentiment frustrant de n'avoir
+              retenu aucun point essentiel.
+            </p>
+          </div>
+
+          <div class="dor-card">
+            <span class="dor-icon">✕</span>
+            <p class="dor-text">
+              Ressentir une surcharge mentale et un manque de confiance avant
+              les séances de briefing, les examens théoriques DGAC ou le test en
+              vol avec l'examinateur.
+            </p>
+          </div>
+        </div>
+
+        <div
+          class="solution-box-custom"
+          style="
+            text-align: center;
+            margin-top: 32px;
+            font-size: 1.15rem;
+            color: #135f7e;
+            font-weight: 600;
+            line-height: 1.5;
+          "
+        >
+          <strong>→ L'application Pilote Privé – PPL(A) DGAC / EASA</strong> a
+          été conçue pour simplifier chaque concept aéronautique clé. La formule
+          à vie ajoute les 120 contenus de l'espace membre : des révisions
+          ultra-rapides et une mémorisation maximale en quelques minutes.
+        </div>
       </div>
+    </section>
 
-      <!-- CARDS LIST -->
-      <div class="recebe-cards-container">
-        <div class="recebe-card">
-          <div class="recebe-card-check">✓</div>
-          <div class="recebe-card-text">L'application PPL(A) DGAC / EASA : révisions visuelles sur smartphone, tablette et ordinateur</div>
-        </div>
-
-        <div class="recebe-card">
-          <div class="recebe-card-check">✓</div>
-          <div class="recebe-card-text">Module 1 — Espaces Aériens & Réglementation Opérationnelle : Classification des espaces (Classes A à G), Minima météo VFR, Balisage et signalisation d'aérodrome, Règles de l'air SERA</div>
-        </div>
-
-        <div class="recebe-card">
-          <div class="recebe-card-check">✓</div>
-          <div class="recebe-card-text">Module 2 — Météorologie Aéronautique : Décodage METAR/TAF, Masses d'air, Systèmes frontaux, Nébulosité, Cisaillement de vent, Brouillards et Systèmes bariques</div>
-        </div>
-
-        <div class="recebe-card">
-          <div class="recebe-card-check">✓</div>
-          <div class="recebe-card-text">Module 3 — Navigation & Préparation du Vol VFR : Cartes aéronautiques OACI 1:500 000, Calcul du vent et dérive, Routes vraies et magnétiques, Vitesse sol, Devis carburant et Calculateur de vol</div>
-        </div>
-
-        <div class="recebe-card">
-          <div class="recebe-card-check">✓</div>
-          <div class="recebe-card-text">Module 4 — Principes du Vol & Aérodynamique : Les 4 forces du vol, Profil d'aile, Portance, Traînée, Décrochage, Vrille et Stabilité de l'appareil</div>
-        </div>
-
-        <div class="recebe-card">
-          <div class="recebe-card-check">✓</div>
-          <div class="recebe-card-text">Module 5 — Systèmes Avion & Instruments de Bord : Moteurs à pistons, Circuit anémobarométrique (Pitot-statique), Instruments gyroscopiques, Circuit électrique et Circuit visuel en T ("Six Pack")</div>
-        </div>
-
-        <div class="recebe-card">
-          <div class="recebe-card-check">✓</div>
-          <div class="recebe-card-text">Espace membre : les 120 contenus classés par matière, inclus dans la formule accès à vie — le même programme, livré dans votre espace</div>
-        </div>
-
-        <div class="recebe-card">
-          <div class="recebe-card-check">✓</div>
-          <div class="recebe-card-text">Formule à vie : un seul paiement, sans abonnement ni frais cachés</div>
-        </div>
-      </div>
-
-      <!-- FOOTER TEXT -->
-      <p class="recebe-footer-text">
-        Recevez l'accès à l'application par e-mail et, avec la formule à vie, entrez immédiatement dans l'espace membre pour préparer votre brevet de pilote privé PPL(A).
-      </p>
-    </div>
-  </section>
-
-  <!-- PREMIUM BONUSES -->
-  <section class="section-padding bonus-section">
-    <div class="container">
-      <span class="section-badge badge-gold">CADEAUX EXCLUSIFS</span>
-      <h2 class="section-title" style="color: var(--white);">Bonus Exclusifs <span style="color: #38bdf8;">Inclus</span></h2>
-      <p class="section-subtitle" style="color: var(--gray-300);">
-        Choisissez <strong>l'Accès à Vie aujourd'hui</strong> et économisez <strong>25,00 €</strong> grâce à ces bonus, offerts <strong>100% gratuitement</strong> :
-      </p>
-
-      <div class="bonus-grid" id="bonusGrid">
-        <!-- Rendered dynamically by JavaScript -->
-      </div>
-
-      <div class="bonus-total-box">
-        <p class="bonus-total-text">
-          Plus de <strong>25 € de valeur en bonus offerts</strong>. Inclus gratuitement aujourd'hui avec l'Accès à Vie.
+    <!-- VISUAL LIBRARY MULTI-CAROUSEL SECTION -->
+    <section class="section-padding biblioteca-section" id="biblioteca">
+      <div class="container text-center">
+        <span
+          class="section-badge badge-gold"
+          style="
+            background: rgba(2, 132, 199, 0.12);
+            color: #0284c7;
+            border-color: rgba(2, 132, 199, 0.3);
+          "
+        >
+          ESPACE MEMBRE · 120 CONTENUS
+        </span>
+        <h2 class="section-title" style="color: var(--white)">
+          Explorez les <span style="color: #38bdf8">120 Contenus</span> de
+          l'Espace Membre
+        </h2>
+        <p class="section-subtitle" style="color: var(--gray-300)">
+          Le même programme visuel, organisé dans votre espace membre et classé
+          par matière. Consultable dans l'application, sur smartphone, tablette
+          ou ordinateur — inclus uniquement avec l'accès à vie.
         </p>
       </div>
-    </div>
-  </section>
 
-  <!-- TESTIMONIALS SECTION -->
-  <section class="section-padding depoimentos-section">
-    <div class="container text-center">
-      <h2 class="section-title" style="color: #0F172A; font-size: 2.4rem; margin-bottom: 12px; font-weight: 800; text-align: center;">Avis de <span style="color: #0284c7;">Pilotes</span></h2>
-      <p class="section-subtitle" style="color: #475569; font-size: 1.15rem; max-width: 650px; margin: 0 auto 50px auto; line-height: 1.5; font-weight: 400; text-align: center;">
-        Plus de <strong style="color: #0f172a; font-weight: 800;">3 000 élèves-pilotes</strong> révisent déjà avec l'application. Découvrez leurs <strong style="color: #0f172a; font-weight: 800;">retours d'expérience</strong> :
-      </p>
-    </div>
+      <div class="container">
+        <div class="cmp" data-cmp>
+          <div class="cmp-sides" aria-hidden="true">
+            <span>PDF classique · 612 pages</span>
+            <span>Espace membre · 120 fiches</span>
+          </div>
+          <div
+            class="cmp-frame"
+            role="slider"
+            tabindex="0"
+            aria-valuemin="0"
+            aria-valuemax="100"
+            aria-valuenow="50"
+            aria-label="Comparer le manuel PDF et l'espace membre"
+            aria-valuetext="Manuel PDF visible à 50 pour cent"
+          >
+            <div class="cmp-after">
+              <img
+                src="./assets/cmp-phone.webp?v=5"
+                width="596"
+                height="1024"
+                alt="Espace membre sur smartphone : bibliothèque et fiches illustrées"
+                draggable="false"
+              />
+            </div>
 
-    <!-- Infinite Carousel Track Wrapper -->
-    <div class="depoimentos-carousel-wrapper">
-      <div class="depoimentos-track">
-        <!-- Set 1 -->
-        <div class="depoimento-card">
-          <div class="depoimento-stars">⭐⭐⭐⭐⭐</div>
-          <p class="depoimento-quote">"L'application a totalement transformé ma manière de réviser. La météo et la navigation me paraissaient être un vrai casse-tête, mais avec ces schémas clairs j'ai enfin tout assimilé en deux fois moins de temps."</p>
-          <div class="depoimento-header">
-            <div class="depoimento-profile">
-              <div class="avatar-circle">CE</div>
-              <div>
-                <h4 class="depoimento-name">Carlos E. <span class="badge-verificado">Acheteur Vérifié</span></h4>
-                <p class="depoimento-role">Pilote Privé (PPL)</p>
+            <div class="cmp-before">
+              <div class="cmp-before-inner">
+                <div class="pdf-viewer" aria-hidden="true">
+                  <div class="pdf-sheet">
+                    <div class="pdf-toolbar">
+                      <div class="pdf-file">
+                        <span class="pdf-file-badge">PDF</span>
+                        <span class="pdf-file-name"
+                          >Manuel_theorique_PPL_A.pdf</span
+                        >
+                      </div>
+                      <div class="pdf-pager">
+                        <span class="pdf-pager-btn">‹</span>
+                        <span class="pdf-pager-current">187</span>
+                        <span class="pdf-pager-total">/ 612</span>
+                        <span class="pdf-pager-btn">›</span>
+                      </div>
+                      <div class="pdf-zoom">
+                        <span>−</span>
+                        <span class="pdf-zoom-value">140%</span>
+                        <span>+</span>
+                      </div>
+                    </div>
+                    <div class="pdf-stage">
+                      <article class="pdf-page">
+                        <header class="pdf-running">
+                          <span>PPL(A) · DGAC / EASA</span>
+                          <span>Chapitre 4</span>
+                        </header>
+                        <h3 class="pdf-doc-title">Règles de vol à vue (VFR)</h3>
+                        <p class="pdf-doc-kicker">
+                          4.2 &nbsp;Conditions météorologiques de vol à vue —
+                          extrait du manuel
+                        </p>
+
+                        <h4>4.2.1 &nbsp;Définition</h4>
+                        <p>
+                          Le vol à vue est un régime dans lequel le pilote
+                          conduit l’aéronef en conservant des références
+                          visuelles extérieures. Il reste responsable de sa
+                          navigation, de l’anticollision et du respect des
+                          conditions VMC. Le chapitre renvoie aux règles SERA,
+                          sans schéma, sans code couleur et sans résumé.
+                        </p>
+
+                        <h4>4.2.2 &nbsp;Minima en espace non contrôlé</h4>
+                        <p>
+                          Sauf consigne plus restrictive publiée à l’AIP, sous
+                          le FL&nbsp;100&nbsp;: visibilité en vol de
+                          <span class="pdf-mark">5&nbsp;km</span>&nbsp;;
+                          distance horizontale aux nuages de
+                          <span class="pdf-mark">1&nbsp;500&nbsp;m</span>&nbsp;;
+                          distance verticale de
+                          <span class="pdf-mark"
+                            >300&nbsp;m (1&nbsp;000&nbsp;ft)</span
+                          >. Sous 3&nbsp;000&nbsp;ft AMSL ou 1&nbsp;000&nbsp;ft
+                          ASFC, hors des nuages et en vue du sol, la visibilité
+                          peut être ramenée à 1&nbsp;500&nbsp;m si la vitesse
+                          indiquée ne dépasse pas 140&nbsp;kt.
+                        </p>
+
+                        <h4>4.2.3 &nbsp;Hauteurs minimales de survol</h4>
+                        <p>
+                          Sauf pour décoller ou atterrir, un vol VFR ne
+                          s’effectue pas en dessous de 300&nbsp;m
+                          (1&nbsp;000&nbsp;ft) au-dessus de l’obstacle le plus
+                          élevé dans un rayon de 600&nbsp;m au-dessus des
+                          agglomérations, ni en dessous de 150&nbsp;m
+                          (500&nbsp;ft) au-dessus du sol ou de l’eau ailleurs.
+                          Le jour et la nuit font l’objet de paragraphes
+                          distincts, plus loin dans le chapitre.
+                        </p>
+
+                        <p class="pdf-table-caption">
+                          Tableau 4.1 — Rappel des minima (le schéma
+                          correspondant figure au chapitre 9)
+                        </p>
+                        <table class="pdf-table">
+                          <thead>
+                            <tr>
+                              <th>Zone</th>
+                              <th>Visibilité</th>
+                              <th>Nuages</th>
+                              <th>Hauteur</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <td>Espace G, au-dessus de 3&nbsp;000&nbsp;ft</td>
+                              <td>5&nbsp;km</td>
+                              <td>1&nbsp;500&nbsp;m / 300&nbsp;m</td>
+                              <td>—</td>
+                            </tr>
+                            <tr>
+                              <td>Espace G, près du sol</td>
+                              <td>5&nbsp;km ou 1&nbsp;500&nbsp;m</td>
+                              <td>Hors nuages, sol en vue</td>
+                              <td>—</td>
+                            </tr>
+                            <tr>
+                              <td>Agglomération</td>
+                              <td>—</td>
+                              <td>—</td>
+                              <td>300&nbsp;m / 1&nbsp;000&nbsp;ft</td>
+                            </tr>
+                            <tr>
+                              <td>Campagne ou mer</td>
+                              <td>—</td>
+                              <td>—</td>
+                              <td>150&nbsp;m / 500&nbsp;ft</td>
+                            </tr>
+                          </tbody>
+                        </table>
+
+                        <p class="pdf-note">
+                          1. SERA.5001, SERA.5005, SERA.5015 et AIP France
+                          ENR&nbsp;1.2. Document statique&nbsp;: pas de
+                          recherche, pas de schéma, pas de suivi.
+                        </p>
+                        <footer class="pdf-footer">
+                          <span>Manuel théorique PPL(A)</span>
+                          <span>187</span>
+                        </footer>
+                      </article>
+                    </div>
+                  </div>
+                </div>
               </div>
+            </div>
+
+            <div class="cmp-divider" aria-hidden="true">
+              <span class="cmp-knob">
+                <svg
+                  width="22"
+                  height="22"
+                  viewBox="0 0 22 22"
+                  fill="none"
+                  aria-hidden="true"
+                >
+                  <path
+                    d="M8.5 5.5 L4.5 11 L8.5 16.5"
+                    stroke="#0f172a"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                  <path
+                    d="M13.5 5.5 L17.5 11 L13.5 16.5"
+                    stroke="#0f172a"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </span>
+            </div>
+          </div>
+
+          <p class="cmp-hint">
+            ← &nbsp;Glissez pour comparer le manuel PDF et l’espace membre&nbsp;
+            →
+          </p>
+
+          <div class="cmp-legend">
+            <div class="cmp-legend-item">
+              <span class="cmp-legend-kicker">Avant</span>
+              <strong>Le manuel PDF</strong>
+              <p>
+                Des centaines de pages austères. Aucun schéma, aucune recherche,
+                difficile à réviser sur le téléphone juste avant un briefing.
+              </p>
+            </div>
+            <div class="cmp-legend-item cmp-legend-item-app">
+              <span class="cmp-legend-kicker">Avec l’accès à vie</span>
+              <strong>L’espace membre</strong>
+              <p>
+                Le même programme, en 120 fiches visuelles classées par matière.
+                Dans l’application, sur smartphone, tablette ou ordinateur.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section-padding rotina-section" id="rotina">
+      <div class="container">
+        <div class="text-center" style="margin-bottom: 40px">
+          <span class="rotina-badge">CONSTATEZ LA DIFFÉRENCE</span>
+          <h2 class="rotina-title">
+            Comment Cela Transforme Vos Révisions
+            <span class="highlight-blue">dans la Pratique :</span>
+          </h2>
+          <p class="rotina-subtitle">
+            Comparez la frustration d'ingurgiter des manuels théoriques denses
+            et monotones avec l'efficacité de l'application et des contenus
+            visuels à haute rétention.
+          </p>
+        </div>
+
+        <div class="rotina-comparison-card">
+          <!-- Item 1 -->
+          <div class="comparison-row row-decline">
+            <div class="comparison-icon icon-cross">❌</div>
+            <div class="comparison-text">
+              Passer des heures à lire des pages austères sans retenir la
+              réglementation, les codes METAR ou les formules de navigation.
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="comparison-row row-accept">
+            <div class="comparison-icon icon-check">✔</div>
+            <div class="comparison-text">
+              Réviser les concepts clés en quelques minutes dans l'application,
+              avec des écrans clairs, des codes couleurs et des leçons courtes.
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="comparison-row row-decline">
+            <div class="comparison-icon icon-cross">❌</div>
+            <div class="comparison-text">
+              Hésiter constamment sur les QCM théoriques DGAC à cause d'une
+              mémoire floue et de notions trop abstraites.
+            </div>
+          </div>
+
+          <!-- Item 4 -->
+          <div class="comparison-row row-accept">
+            <div class="comparison-icon icon-check">✔</div>
+            <div class="comparison-text">
+              Retrouver dans l'application des explications visuelles limpides
+              sur la mécanique du vol, les axes de rotation, la stabilité, le
+              centrage et les systèmes moteurs.
+            </div>
+          </div>
+
+          <!-- Item 5 -->
+          <div class="comparison-row row-decline">
+            <div class="comparison-icon icon-cross">❌</div>
+            <div class="comparison-text">
+              Accumuler la fatigue mentale et le doute avant chaque briefing
+              instructeur, contrôle d'étape et test en vol.
+            </div>
+          </div>
+
+          <!-- Item 6 -->
+          <div class="comparison-row row-accept">
+            <div class="comparison-icon icon-check">✔</div>
+            <div class="comparison-text">
+              Avoir l'application dans la poche, et — avec l'accès à vie — les
+              120 contenus de l'espace membre prêts à être consultés n'importe
+              où et n'importe quand.
             </div>
           </div>
         </div>
 
-        <div class="depoimento-card">
-          <div class="depoimento-stars">⭐⭐⭐⭐⭐</div>
-          <p class="depoimento-quote">"J'avais toujours du mal à retenir les règles des espaces aériens et le calcul du vent de travers. Ce support va droit au but, la présentation est soignée et très facile à assimiler. Ça vaut largement son prix !"</p>
-          <div class="depoimento-header">
-            <div class="depoimento-profile">
-              <div class="avatar-circle">AS</div>
-              <div>
-                <h4 class="depoimento-name">Amanda S. <span class="badge-verificado">Acheteur Vérifié</span></h4>
-                <p class="depoimento-role">Élève-Pilote PPL(A)</p>
-              </div>
+        <!-- CTA Button for Rotina Section -->
+        <div style="margin-top: 40px; text-align: center">
+          <a
+            href="#oferta"
+            class="btn-green-cta"
+            style="
+              display: inline-block;
+              width: auto;
+              max-width: 100%;
+              padding: 18px 40px;
+              font-size: 1.15rem;
+            "
+          >
+            JE VEUX BOOSTER MES RÉVISIONS AÉRONAUTIQUES ↓
+          </a>
+          <div class="rotina-security-text">
+            🔒 Paiement 100% Sécurisé · Garantie 7 Jours Satisfait ou Remboursé
+            · Accès Immédiat à Vie
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHAT YOU GET SECTION -->
+    <section class="section-padding recebe-section" id="recebe">
+      <div class="container">
+        <div class="text-center" style="margin-bottom: 50px">
+          <h2
+            class="section-title"
+            style="
+              color: #0f172a;
+              font-size: 2.4rem;
+              margin-bottom: 12px;
+              font-weight: 800;
+              text-align: center;
+            "
+          >
+            Ce Que Vous <span style="color: #0284c7">Recevez</span>
+          </h2>
+          <p
+            class="section-subtitle"
+            style="
+              color: #475569;
+              font-size: 1.15rem;
+              max-width: 650px;
+              margin: 0 auto;
+              line-height: 1.5;
+              font-weight: 400;
+              text-align: center;
+            "
+          >
+            <strong style="color: #0f172a; font-weight: 800"
+              >L'application Pilote Privé – PPL(A) DGAC / EASA</strong
+            >. Avec la formule à vie :
+            <strong style="color: #0f172a; font-weight: 800"
+              >accès permanent + 120 leçons dans l'espace membre + 4 modules
+              bonus</strong
+            >.
+          </p>
+        </div>
+
+        <!-- CENTERED MOCKUP BOX -->
+        <div class="recebe-mockup-wrapper-centered">
+          <img
+            src="./assets/dans-application.webp"
+            width="1440"
+            height="860"
+            alt="Une fiche illustrée et son quiz dans l’application Plan de vol"
+            class="recebe-mockup-centered-img"
+            loading="lazy"
+            decoding="async"
+          />
+        </div>
+
+        <!-- BLUE VITALICIO BADGE -->
+        <div class="recebe-badge-row">
+          <span class="recebe-badge-vitalicio"
+            >🟢 DISPONIBLE MAINTENANT : APPLICATION + ACCÈS IMMÉDIAT</span
+          >
+        </div>
+
+        <!-- CARDS LIST -->
+        <div class="recebe-cards-container">
+          <div class="recebe-card">
+            <div class="recebe-card-check">✓</div>
+            <div class="recebe-card-text">
+              L'application PPL(A) DGAC / EASA : révisions visuelles sur
+              smartphone, tablette et ordinateur
+            </div>
+          </div>
+
+          <div class="recebe-card">
+            <div class="recebe-card-check">✓</div>
+            <div class="recebe-card-text">
+              Module 1 — Espaces Aériens & Réglementation Opérationnelle :
+              Classification des espaces (Classes A à G), Minima météo VFR,
+              Balisage et signalisation d'aérodrome, Règles de l'air SERA
+            </div>
+          </div>
+
+          <div class="recebe-card">
+            <div class="recebe-card-check">✓</div>
+            <div class="recebe-card-text">
+              Module 2 — Météorologie Aéronautique : Décodage METAR/TAF, Masses
+              d'air, Systèmes frontaux, Nébulosité, Cisaillement de vent,
+              Brouillards et Systèmes bariques
+            </div>
+          </div>
+
+          <div class="recebe-card">
+            <div class="recebe-card-check">✓</div>
+            <div class="recebe-card-text">
+              Module 3 — Navigation & Préparation du Vol VFR : Cartes
+              aéronautiques OACI 1:500 000, Calcul du vent et dérive, Routes
+              vraies et magnétiques, Vitesse sol, Devis carburant et Calculateur
+              de vol
+            </div>
+          </div>
+
+          <div class="recebe-card">
+            <div class="recebe-card-check">✓</div>
+            <div class="recebe-card-text">
+              Module 4 — Principes du Vol & Aérodynamique : Les 4 forces du vol,
+              Profil d'aile, Portance, Traînée, Décrochage, Vrille et Stabilité
+              de l'appareil
+            </div>
+          </div>
+
+          <div class="recebe-card">
+            <div class="recebe-card-check">✓</div>
+            <div class="recebe-card-text">
+              Module 5 — Systèmes Avion & Instruments de Bord : Moteurs à
+              pistons, Circuit anémobarométrique (Pitot-statique), Instruments
+              gyroscopiques, Circuit électrique et Circuit visuel en T ("Six
+              Pack")
+            </div>
+          </div>
+
+          <div class="recebe-card">
+            <div class="recebe-card-check">✓</div>
+            <div class="recebe-card-text">
+              Espace membre : les 120 contenus classés par matière, inclus dans
+              la formule accès à vie — le même programme, livré dans votre
+              espace
+            </div>
+          </div>
+
+          <div class="recebe-card">
+            <div class="recebe-card-check">✓</div>
+            <div class="recebe-card-text">
+              Formule à vie : un seul paiement, sans abonnement ni frais cachés
             </div>
           </div>
         </div>
 
-        <div class="depoimento-card">
-          <div class="depoimento-stars">⭐⭐⭐⭐⭐</div>
-          <p class="depoimento-quote">"Les illustrations d'aérodynamique et d'instruments sont d'une qualité remarquable. Au lieu de passer des heures sur des pages de cours austères, je révisais dans l'application avant chaque séance de vol et de briefing."</p>
-          <div class="depoimento-header">
-            <div class="depoimento-profile">
-              <div class="avatar-circle">RP</div>
-              <div>
-                <h4 class="depoimento-name">Rodrigo P. <span class="badge-verificado">Acheteur Vérifié</span></h4>
-                <p class="depoimento-role">Élève-Pilote en aéroclub</p>
+        <!-- FOOTER TEXT -->
+        <p class="recebe-footer-text">
+          Recevez l'accès à l'application par e-mail et, avec la formule à vie,
+          entrez immédiatement dans l'espace membre pour préparer votre brevet
+          de pilote privé PPL(A).
+        </p>
+      </div>
+    </section>
+
+    <!-- PREMIUM BONUSES -->
+    <section class="section-padding bonus-section">
+      <div class="container">
+        <span class="section-badge badge-gold">CADEAUX EXCLUSIFS</span>
+        <h2 class="section-title" style="color: var(--white)">
+          Bonus Exclusifs <span style="color: #38bdf8">Inclus</span>
+        </h2>
+        <p class="section-subtitle" style="color: var(--gray-300)">
+          Choisissez <strong>l'Accès à Vie aujourd'hui</strong> et économisez
+          <strong>25,00 €</strong> grâce à ces bonus, offerts
+          <strong>100% gratuitement</strong> :
+        </p>
+
+        <div class="bonus-grid" id="bonusGrid">
+          <!-- Rendered dynamically by JavaScript -->
+        </div>
+
+        <div class="bonus-total-box">
+          <p class="bonus-total-text">
+            Plus de <strong>25 € de valeur en bonus offerts</strong>. Inclus
+            gratuitement aujourd'hui avec l'Accès à Vie.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section class="section-padding depoimentos-section">
+      <div class="container text-center">
+        <h2
+          class="section-title"
+          style="
+            color: #0f172a;
+            font-size: 2.4rem;
+            margin-bottom: 12px;
+            font-weight: 800;
+            text-align: center;
+          "
+        >
+          Avis de <span style="color: #0284c7">Pilotes</span>
+        </h2>
+        <p
+          class="section-subtitle"
+          style="
+            color: #475569;
+            font-size: 1.15rem;
+            max-width: 650px;
+            margin: 0 auto 50px auto;
+            line-height: 1.5;
+            font-weight: 400;
+            text-align: center;
+          "
+        >
+          Plus de
+          <strong style="color: #0f172a; font-weight: 800"
+            >3 000 élèves-pilotes</strong
+          >
+          révisent déjà avec l'application. Découvrez leurs
+          <strong style="color: #0f172a; font-weight: 800"
+            >retours d'expérience</strong
+          >
+          :
+        </p>
+      </div>
+
+      <!-- Infinite Carousel Track Wrapper -->
+      <div class="depoimentos-carousel-wrapper">
+        <div class="depoimentos-track">
+          <!-- Set 1 -->
+          <div class="depoimento-card">
+            <div class="depoimento-stars">⭐⭐⭐⭐⭐</div>
+            <p class="depoimento-quote">
+              "L'application a totalement transformé ma manière de réviser. La
+              météo et la navigation me paraissaient être un vrai casse-tête,
+              mais avec ces schémas clairs j'ai enfin tout assimilé en deux fois
+              moins de temps."
+            </p>
+            <div class="depoimento-header">
+              <div class="depoimento-profile">
+                <div class="avatar-circle">CE</div>
+                <div>
+                  <h4 class="depoimento-name">
+                    Carlos E.
+                    <span class="badge-verificado">Acheteur Vérifié</span>
+                  </h4>
+                  <p class="depoimento-role">Pilote Privé (PPL)</p>
+                </div>
               </div>
             </div>
           </div>
-        </div>
 
-        <div class="depoimento-card">
-          <div class="depoimento-stars">⭐⭐⭐⭐⭐</div>
-          <p class="depoimento-quote">"Le module METAR de l'application et les leçons de navigation m'ont apporté la confiance qui me manquait. J'ai validé mon examen théorique sans stress ni blocage."</p>
-          <div class="depoimento-header">
-            <div class="depoimento-profile">
-              <div class="avatar-circle">ML</div>
-              <div>
-                <h4 class="depoimento-name">Mariana L. <span class="badge-verificado">Acheteur Vérifié</span></h4>
-                <p class="depoimento-role">Pilote Privé (PPL)</p>
+          <div class="depoimento-card">
+            <div class="depoimento-stars">⭐⭐⭐⭐⭐</div>
+            <p class="depoimento-quote">
+              "J'avais toujours du mal à retenir les règles des espaces aériens
+              et le calcul du vent de travers. Ce support va droit au but, la
+              présentation est soignée et très facile à assimiler. Ça vaut
+              largement son prix !"
+            </p>
+            <div class="depoimento-header">
+              <div class="depoimento-profile">
+                <div class="avatar-circle">AS</div>
+                <div>
+                  <h4 class="depoimento-name">
+                    Amanda S.
+                    <span class="badge-verificado">Acheteur Vérifié</span>
+                  </h4>
+                  <p class="depoimento-role">Élève-Pilote PPL(A)</p>
+                </div>
               </div>
             </div>
           </div>
-        </div>
 
-        <div class="depoimento-card">
-          <div class="depoimento-stars">⭐⭐⭐⭐⭐</div>
-          <p class="depoimento-quote">"Un support pédagogique remarquable. Je le recommande à tous mes élèves en aéroclub qui ont besoin de maîtriser la théorie aéronautique de manière rapide, visuelle et intuitive."</p>
-          <div class="depoimento-header">
-            <div class="depoimento-profile">
-              <div class="avatar-circle">RT</div>
-              <div>
-                <h4 class="depoimento-name">Robert T. <span class="badge-verificado">Acheteur Vérifié</span></h4>
-                <p class="depoimento-role">Instructeur de Vol (FI)</p>
+          <div class="depoimento-card">
+            <div class="depoimento-stars">⭐⭐⭐⭐⭐</div>
+            <p class="depoimento-quote">
+              "Les illustrations d'aérodynamique et d'instruments sont d'une
+              qualité remarquable. Au lieu de passer des heures sur des pages de
+              cours austères, je révisais dans l'application avant chaque séance
+              de vol et de briefing."
+            </p>
+            <div class="depoimento-header">
+              <div class="depoimento-profile">
+                <div class="avatar-circle">RP</div>
+                <div>
+                  <h4 class="depoimento-name">
+                    Rodrigo P.
+                    <span class="badge-verificado">Acheteur Vérifié</span>
+                  </h4>
+                  <p class="depoimento-role">Élève-Pilote en aéroclub</p>
+                </div>
               </div>
             </div>
           </div>
-        </div>
 
-        <div class="depoimento-card">
-          <div class="depoimento-stars">⭐⭐⭐⭐⭐</div>
-          <p class="depoimento-quote">"Les explications visuelles sont fantastiques. J'ai arrêté de perdre du temps avec des résumés incomplets sur le web. L'application cible exactement ce qu'il faut savoir pour réussir son examen. Hautement recommandé !"</p>
-          <div class="depoimento-header">
-            <div class="depoimento-profile">
-              <div class="avatar-circle">TB</div>
-              <div>
-                <h4 class="depoimento-name">Thomas B. <span class="badge-verificado">Acheteur Vérifié</span></h4>
-                <p class="depoimento-role">Élève-Pilote / Passionné d'aviation</p>
+          <div class="depoimento-card">
+            <div class="depoimento-stars">⭐⭐⭐⭐⭐</div>
+            <p class="depoimento-quote">
+              "Le module METAR de l'application et les leçons de navigation
+              m'ont apporté la confiance qui me manquait. J'ai validé mon examen
+              théorique sans stress ni blocage."
+            </p>
+            <div class="depoimento-header">
+              <div class="depoimento-profile">
+                <div class="avatar-circle">ML</div>
+                <div>
+                  <h4 class="depoimento-name">
+                    Mariana L.
+                    <span class="badge-verificado">Acheteur Vérifié</span>
+                  </h4>
+                  <p class="depoimento-role">Pilote Privé (PPL)</p>
+                </div>
               </div>
             </div>
           </div>
-        </div>
 
-        <!-- Duplicated Set for Infinite Loop -->
-        <div class="depoimento-card">
-          <div class="depoimento-stars">⭐⭐⭐⭐⭐</div>
-          <p class="depoimento-quote">"L'application a totalement transformé ma manière de réviser. La météo et la navigation me paraissaient être un vrai casse-tête, mais avec ces schémas clairs j'ai enfin tout assimilé en deux fois moins de temps."</p>
-          <div class="depoimento-header">
-            <div class="depoimento-profile">
-              <div class="avatar-circle">CE</div>
-              <div>
-                <h4 class="depoimento-name">Carlos E. <span class="badge-verificado">Acheteur Vérifié</span></h4>
-                <p class="depoimento-role">Pilote Privé (PPL)</p>
+          <div class="depoimento-card">
+            <div class="depoimento-stars">⭐⭐⭐⭐⭐</div>
+            <p class="depoimento-quote">
+              "Un support pédagogique remarquable. Je le recommande à tous mes
+              élèves en aéroclub qui ont besoin de maîtriser la théorie
+              aéronautique de manière rapide, visuelle et intuitive."
+            </p>
+            <div class="depoimento-header">
+              <div class="depoimento-profile">
+                <div class="avatar-circle">RT</div>
+                <div>
+                  <h4 class="depoimento-name">
+                    Robert T.
+                    <span class="badge-verificado">Acheteur Vérifié</span>
+                  </h4>
+                  <p class="depoimento-role">Instructeur de Vol (FI)</p>
+                </div>
               </div>
             </div>
           </div>
-        </div>
 
-        <div class="depoimento-card">
-          <div class="depoimento-stars">⭐⭐⭐⭐⭐</div>
-          <p class="depoimento-quote">"J'avais toujours du mal à retenir les règles des espaces aériens et le calcul du vent de travers. Ce support va droit au but, la présentation est soignée et très facile à assimiler. Ça vaut largement son prix !"</p>
-          <div class="depoimento-header">
-            <div class="depoimento-profile">
-              <div class="avatar-circle">AS</div>
-              <div>
-                <h4 class="depoimento-name">Amanda S. <span class="badge-verificado">Acheteur Vérifié</span></h4>
-                <p class="depoimento-role">Élève-Pilote PPL(A)</p>
+          <div class="depoimento-card">
+            <div class="depoimento-stars">⭐⭐⭐⭐⭐</div>
+            <p class="depoimento-quote">
+              "Les explications visuelles sont fantastiques. J'ai arrêté de
+              perdre du temps avec des résumés incomplets sur le web.
+              L'application cible exactement ce qu'il faut savoir pour réussir
+              son examen. Hautement recommandé !"
+            </p>
+            <div class="depoimento-header">
+              <div class="depoimento-profile">
+                <div class="avatar-circle">TB</div>
+                <div>
+                  <h4 class="depoimento-name">
+                    Thomas B.
+                    <span class="badge-verificado">Acheteur Vérifié</span>
+                  </h4>
+                  <p class="depoimento-role">
+                    Élève-Pilote / Passionné d'aviation
+                  </p>
+                </div>
               </div>
             </div>
           </div>
-        </div>
 
-        <div class="depoimento-card">
-          <div class="depoimento-stars">⭐⭐⭐⭐⭐</div>
-          <p class="depoimento-quote">"Les illustrations d'aérodynamique et d'instruments sont d'une qualité remarquable. Au lieu de passer des heures sur des pages de cours austères, je révisais dans l'application avant chaque séance de vol et de briefing."</p>
-          <div class="depoimento-header">
-            <div class="depoimento-profile">
-              <div class="avatar-circle">RP</div>
-              <div>
-                <h4 class="depoimento-name">Rodrigo P. <span class="badge-verificado">Acheteur Vérifié</span></h4>
-                <p class="depoimento-role">Élève-Pilote en aéroclub</p>
+          <!-- Duplicated Set for Infinite Loop -->
+          <div class="depoimento-card">
+            <div class="depoimento-stars">⭐⭐⭐⭐⭐</div>
+            <p class="depoimento-quote">
+              "L'application a totalement transformé ma manière de réviser. La
+              météo et la navigation me paraissaient être un vrai casse-tête,
+              mais avec ces schémas clairs j'ai enfin tout assimilé en deux fois
+              moins de temps."
+            </p>
+            <div class="depoimento-header">
+              <div class="depoimento-profile">
+                <div class="avatar-circle">CE</div>
+                <div>
+                  <h4 class="depoimento-name">
+                    Carlos E.
+                    <span class="badge-verificado">Acheteur Vérifié</span>
+                  </h4>
+                  <p class="depoimento-role">Pilote Privé (PPL)</p>
+                </div>
               </div>
             </div>
           </div>
-        </div>
 
-        <div class="depoimento-card">
-          <div class="depoimento-stars">⭐⭐⭐⭐⭐</div>
-          <p class="depoimento-quote">"Le module METAR de l'application et les leçons de navigation m'ont apporté la confiance qui me manquait. J'ai validé mon examen théorique sans stress ni blocage."</p>
-          <div class="depoimento-header">
-            <div class="depoimento-profile">
-              <div class="avatar-circle">ML</div>
-              <div>
-                <h4 class="depoimento-name">Mariana L. <span class="badge-verificado">Acheteur Vérifié</span></h4>
-                <p class="depoimento-role">Pilote Privé (PPL)</p>
+          <div class="depoimento-card">
+            <div class="depoimento-stars">⭐⭐⭐⭐⭐</div>
+            <p class="depoimento-quote">
+              "J'avais toujours du mal à retenir les règles des espaces aériens
+              et le calcul du vent de travers. Ce support va droit au but, la
+              présentation est soignée et très facile à assimiler. Ça vaut
+              largement son prix !"
+            </p>
+            <div class="depoimento-header">
+              <div class="depoimento-profile">
+                <div class="avatar-circle">AS</div>
+                <div>
+                  <h4 class="depoimento-name">
+                    Amanda S.
+                    <span class="badge-verificado">Acheteur Vérifié</span>
+                  </h4>
+                  <p class="depoimento-role">Élève-Pilote PPL(A)</p>
+                </div>
               </div>
             </div>
           </div>
-        </div>
 
-        <div class="depoimento-card">
-          <div class="depoimento-stars">⭐⭐⭐⭐⭐</div>
-          <p class="depoimento-quote">"Un support pédagogique remarquable. Je le recommande à tous mes élèves en aéroclub qui ont besoin de maîtriser la théorie aéronautique de manière rapide, visuelle et intuitive."</p>
-          <div class="depoimento-header">
-            <div class="depoimento-profile">
-              <div class="avatar-circle">RT</div>
-              <div>
-                <h4 class="depoimento-name">Robert T. <span class="badge-verificado">Acheteur Vérifié</span></h4>
-                <p class="depoimento-role">Instructeur de Vol (FI)</p>
+          <div class="depoimento-card">
+            <div class="depoimento-stars">⭐⭐⭐⭐⭐</div>
+            <p class="depoimento-quote">
+              "Les illustrations d'aérodynamique et d'instruments sont d'une
+              qualité remarquable. Au lieu de passer des heures sur des pages de
+              cours austères, je révisais dans l'application avant chaque séance
+              de vol et de briefing."
+            </p>
+            <div class="depoimento-header">
+              <div class="depoimento-profile">
+                <div class="avatar-circle">RP</div>
+                <div>
+                  <h4 class="depoimento-name">
+                    Rodrigo P.
+                    <span class="badge-verificado">Acheteur Vérifié</span>
+                  </h4>
+                  <p class="depoimento-role">Élève-Pilote en aéroclub</p>
+                </div>
               </div>
             </div>
           </div>
-        </div>
 
-        <div class="depoimento-card">
-          <div class="depoimento-stars">⭐⭐⭐⭐⭐</div>
-          <p class="depoimento-quote">"Les explications visuelles sont fantastiques. J'ai arrêté de perdre du temps avec des résumés incomplets sur le web. L'application cible exactement ce qu'il faut savoir pour réussir son examen. Hautement recommandé !"</p>
-          <div class="depoimento-header">
-            <div class="depoimento-profile">
-              <div class="avatar-circle">TB</div>
-              <div>
-                <h4 class="depoimento-name">Thomas B. <span class="badge-verificado">Acheteur Vérifié</span></h4>
-                <p class="depoimento-role">Élève-Pilote / Passionné d'aviation</p>
+          <div class="depoimento-card">
+            <div class="depoimento-stars">⭐⭐⭐⭐⭐</div>
+            <p class="depoimento-quote">
+              "Le module METAR de l'application et les leçons de navigation
+              m'ont apporté la confiance qui me manquait. J'ai validé mon examen
+              théorique sans stress ni blocage."
+            </p>
+            <div class="depoimento-header">
+              <div class="depoimento-profile">
+                <div class="avatar-circle">ML</div>
+                <div>
+                  <h4 class="depoimento-name">
+                    Mariana L.
+                    <span class="badge-verificado">Acheteur Vérifié</span>
+                  </h4>
+                  <p class="depoimento-role">Pilote Privé (PPL)</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="depoimento-card">
+            <div class="depoimento-stars">⭐⭐⭐⭐⭐</div>
+            <p class="depoimento-quote">
+              "Un support pédagogique remarquable. Je le recommande à tous mes
+              élèves en aéroclub qui ont besoin de maîtriser la théorie
+              aéronautique de manière rapide, visuelle et intuitive."
+            </p>
+            <div class="depoimento-header">
+              <div class="depoimento-profile">
+                <div class="avatar-circle">RT</div>
+                <div>
+                  <h4 class="depoimento-name">
+                    Robert T.
+                    <span class="badge-verificado">Acheteur Vérifié</span>
+                  </h4>
+                  <p class="depoimento-role">Instructeur de Vol (FI)</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="depoimento-card">
+            <div class="depoimento-stars">⭐⭐⭐⭐⭐</div>
+            <p class="depoimento-quote">
+              "Les explications visuelles sont fantastiques. J'ai arrêté de
+              perdre du temps avec des résumés incomplets sur le web.
+              L'application cible exactement ce qu'il faut savoir pour réussir
+              son examen. Hautement recommandé !"
+            </p>
+            <div class="depoimento-header">
+              <div class="depoimento-profile">
+                <div class="avatar-circle">TB</div>
+                <div>
+                  <h4 class="depoimento-name">
+                    Thomas B.
+                    <span class="badge-verificado">Acheteur Vérifié</span>
+                  </h4>
+                  <p class="depoimento-role">
+                    Élève-Pilote / Passionné d'aviation
+                  </p>
+                </div>
               </div>
             </div>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- SECTION DIVIDER -->
-  <div class="section-divider-navy"></div>
+    <!-- SECTION DIVIDER -->
+    <div class="section-divider-navy"></div>
 
-  <!-- SPECIAL OFFER & PRICING -->
-  <section class="section-padding oferta-section" id="oferta">
-    <div class="container">
-      <div class="countdown-box">
-        <div style="font-size: 0.8rem; font-weight: 800; color: #ea580c; text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 6px; display: flex; align-items: center; justify-content: center; gap: 6px;">
-          ⏰ OFFRE À DURÉE LIMITÉE
+    <!-- SPECIAL OFFER & PRICING -->
+    <section class="section-padding oferta-section" id="oferta">
+      <div class="container">
+        <div class="countdown-box">
+          <div
+            style="
+              font-size: 0.8rem;
+              font-weight: 800;
+              color: #ea580c;
+              text-transform: uppercase;
+              letter-spacing: 0.08em;
+              margin-bottom: 6px;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              gap: 6px;
+            "
+          >
+            ⏰ OFFRE À DURÉE LIMITÉE
+          </div>
+          <div
+            style="
+              font-size: 1.15rem;
+              font-weight: 800;
+              color: #0f172a;
+              font-family: var(--font-heading);
+              line-height: 1.3;
+            "
+          >
+            Ce tarif promotionnel est valable uniquement aujourd'hui,
+            <span id="current-date-display">...</span>
+          </div>
         </div>
-        <div style="font-size: 1.15rem; font-weight: 800; color: #0f172a; font-family: var(--font-heading); line-height: 1.3;">
-          Ce tarif promotionnel est valable uniquement aujourd'hui, <span id="current-date-display">...</span>
-        </div>
-      </div>
 
-      <h2 class="section-title" style="color: var(--white); font-size: 2.5rem; font-weight: 800; margin-bottom: 12px; text-align: center;">Choisissez Votre <span style="color: #38bdf8;">Formule</span></h2>
-      <p class="section-subtitle" style="color: var(--gray-300); font-size: 1.1rem; text-align: center; max-width: 640px; margin: 0 auto 40px auto; line-height: 1.5;">Deux formules, un paiement unique. <strong>L'application à 17,90 €</strong>, ou <strong>l'accès à vie</strong> avec les 120 contenus de l'espace membre — <strong>garantie satisfait ou remboursé à 100%.</strong></p>
+        <h2
+          class="section-title"
+          style="
+            color: var(--white);
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 12px;
+            text-align: center;
+          "
+        >
+          Choisissez Votre <span style="color: #38bdf8">Formule</span>
+        </h2>
+        <p
+          class="section-subtitle"
+          style="
+            color: var(--gray-300);
+            font-size: 1.1rem;
+            text-align: center;
+            max-width: 640px;
+            margin: 0 auto 40px auto;
+            line-height: 1.5;
+          "
+        >
+          Deux formules, un paiement unique.
+          <strong>L'application à 9,90 €</strong>, ou
+          <strong>l'accès à vie</strong> avec les 120 contenus de l'espace
+          membre — <strong>garantie satisfait ou remboursé à 100%.</strong>
+        </p>
 
-      <div class="pricing-grid">
-        <!-- BASIC PLAN -->
-        <div class="pricing-card plan-basic-card" style="display: flex; flex-direction: column; justify-content: space-between;">
-          <div>
-            <!-- Capsule Badge -->
-            <div style="text-align: center; margin-bottom: 12px; margin-top: 10px;">
-              <span class="plan-capsule-badge" style="background: rgba(100, 116, 139, 0.05); border: 1px solid rgba(100, 116, 139, 0.15); color: #64748b;">Formule Application</span>
+        <div class="pricing-grid">
+          <!-- BASIC PLAN -->
+          <div
+            class="pricing-card plan-basic-card"
+            style="
+              display: flex;
+              flex-direction: column;
+              justify-content: space-between;
+            "
+          >
+            <div>
+              <!-- Capsule Badge -->
+              <div
+                style="
+                  text-align: center;
+                  margin-bottom: 12px;
+                  margin-top: 10px;
+                "
+              >
+                <span
+                  class="plan-capsule-badge"
+                  style="
+                    background: rgba(100, 116, 139, 0.05);
+                    border: 1px solid rgba(100, 116, 139, 0.15);
+                    color: #64748b;
+                  "
+                  >Formule Application</span
+                >
+              </div>
+
+              <h3
+                class="plan-name"
+                style="
+                  text-align: center;
+                  margin-bottom: 24px;
+                  font-size: 1.6rem;
+                  font-weight: 800;
+                "
+              >
+                L'Application
+              </h3>
+
+              <!-- Features List -->
+              <div class="plan-features" style="margin-bottom: 32px">
+                <div
+                  class="plan-feature-item"
+                  style="
+                    display: flex;
+                    align-items: flex-start;
+                    gap: 10px;
+                    margin-bottom: 12px;
+                    font-size: 0.95rem;
+                    line-height: 1.4;
+                    color: #334155;
+                  "
+                >
+                  <span class="check" style="color: #0284c7; font-weight: bold"
+                    >✔</span
+                  >
+                  <span>Accès à l'application PPL(A) DGAC / EASA</span>
+                </div>
+                <div
+                  class="plan-feature-item"
+                  style="
+                    display: flex;
+                    align-items: flex-start;
+                    gap: 10px;
+                    margin-bottom: 12px;
+                    font-size: 0.95rem;
+                    line-height: 1.4;
+                    color: #334155;
+                  "
+                >
+                  <span class="check" style="color: #0284c7; font-weight: bold"
+                    >✔</span
+                  >
+                  <span>Révisions sur smartphone, tablette et ordinateur</span>
+                </div>
+                <div
+                  class="plan-feature-item"
+                  style="
+                    display: flex;
+                    align-items: flex-start;
+                    gap: 10px;
+                    margin-bottom: 12px;
+                    font-size: 0.95rem;
+                    line-height: 1.4;
+                    color: #334155;
+                  "
+                >
+                  <span class="check" style="color: #0284c7; font-weight: bold"
+                    >✔</span
+                  >
+                  <span>6 mois de mises à jour</span>
+                </div>
+                <div
+                  class="plan-feature-item"
+                  style="
+                    display: flex;
+                    align-items: flex-start;
+                    gap: 10px;
+                    margin-bottom: 0;
+                    font-size: 0.95rem;
+                    line-height: 1.4;
+                    color: #a1a1aa;
+                    font-weight: normal;
+                  "
+                >
+                  <span class="check" style="color: #ef4444; font-weight: bold"
+                    >✕</span
+                  >
+                  <span>Espace membre (120 contenus) et bonus NON inclus</span>
+                </div>
+              </div>
+
+              <!-- Price Container -->
+              <div
+                class="plan-price-promo-container"
+                style="text-align: center; margin-bottom: 24px"
+              >
+                <div
+                  class="plan-price-old"
+                  style="font-size: 0.95rem; color: #64748b; margin-bottom: 2px"
+                >
+                  Seulement :
+                </div>
+                <div
+                  class="plan-price-box"
+                  style="
+                    justify-content: center;
+                    margin-bottom: 4px;
+                    display: flex;
+                    align-items: baseline;
+                    gap: 4px;
+                  "
+                >
+                  <span
+                    class="plan-price"
+                    style="
+                      color: #0f172a;
+                      font-size: 3.4rem;
+                      font-weight: 800;
+                      line-height: 1;
+                    "
+                    >9,90</span
+                  >
+                  <span
+                    class="plan-currency"
+                    style="color: #0f172a; font-size: 1.8rem; font-weight: 800"
+                    >€</span
+                  >
+                </div>
+                <div
+                  class="plan-period"
+                  style="font-size: 0.92rem; color: #475569"
+                >
+                  paiement unique
+                </div>
+              </div>
+
+              <!-- White CTA Box Button -->
+              <div style="margin-bottom: 24px">
+                <a
+                  href="https://pay.hotmart.com/M107864005O?checkoutMode=10"
+                  data-checkout="app"
+                  class="btn-basic-cta-box"
+                  style="
+                    width: 100%;
+                    display: block;
+                    background: #ffffff;
+                    border: 1px solid rgba(2, 132, 199, 0.15);
+                    color: #0f172a;
+                    font-family: inherit;
+                    font-size: 1.05rem;
+                    padding: 16px 20px;
+                    font-weight: 800;
+                    border-radius: 12px;
+                    box-shadow: 0 4px 12px rgba(2, 132, 199, 0.02);
+                    cursor: pointer;
+                    transition: all 0.2s ease;
+                    text-align: center;
+                    text-decoration: none;
+                    box-sizing: border-box;
+                  "
+                >
+                  Obtenir l'Application Uniquement
+                  <div
+                    style="
+                      font-size: 1.2rem;
+                      margin-top: 4px;
+                      font-weight: normal;
+                      line-height: 1;
+                    "
+                  >
+                    →
+                  </div>
+                </a>
+              </div>
+
+              <!-- UPSELL BOX -->
+              <div
+                class="plan-basic-upsell-box"
+                style="
+                  background: rgba(2, 132, 199, 0.02);
+                  border: 1px solid rgba(2, 132, 199, 0.12);
+                  border-radius: 12px;
+                  padding: 18px;
+                  margin-top: 24px;
+                  text-align: left;
+                "
+              >
+                <div
+                  style="
+                    display: flex;
+                    align-items: center;
+                    gap: 8px;
+                    margin-bottom: 8px;
+                  "
+                >
+                  <span
+                    style="
+                      background: #135f7e;
+                      color: #ffffff;
+                      font-size: 0.75rem;
+                      font-weight: 800;
+                      padding: 3px 8px;
+                      border-radius: 6px;
+                    "
+                    >94%</span
+                  >
+                  <span
+                    style="color: #0f172a; font-size: 0.88rem; font-weight: 800"
+                    >choisissent l'Accès à Vie</span
+                  >
+                </div>
+                <p
+                  style="
+                    font-size: 0.88rem;
+                    color: #475569;
+                    line-height: 1.4;
+                    margin: 0;
+                  "
+                >
+                  Pour seulement <strong>10 € de plus</strong>, obtenez
+                  <strong>l'accès à vie à l'application</strong> + les
+                  <strong>120 contenus de l'espace membre</strong> + les 4 bonus
+                  exclusifs.
+                </p>
+                <a
+                  href="#plano-complet"
+                  class="upsell-link"
+                  style="
+                    color: #0284c7;
+                    font-weight: 800;
+                    text-decoration: underline;
+                    display: block;
+                    margin-top: 8px;
+                    font-family: var(--font-heading);
+                  "
+                  >Voir l'Accès à Vie + Espace Membre ↓</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- COMPLETE PLAN -->
+          <div
+            class="pricing-card featured"
+            id="plano-completo"
+            style="
+              display: flex;
+              flex-direction: column;
+              justify-content: space-between;
+            "
+          >
+            <div class="featured-badge">⭐ LE PLUS POPULAIRE</div>
+
+            <!-- Small Label -->
+            <div
+              style="text-align: center; margin-bottom: 12px; margin-top: 10px"
+            >
+              <span class="plan-capsule-badge">Formule à Vie</span>
             </div>
 
-            <h3 class="plan-name" style="text-align: center; margin-bottom: 24px; font-size: 1.6rem; font-weight: 800;">L'Application</h3>
-
-            <!-- Features List -->
-            <div class="plan-features" style="margin-bottom: 32px;">
-              <div class="plan-feature-item" style="display: flex; align-items: flex-start; gap: 10px; margin-bottom: 12px; font-size: 0.95rem; line-height: 1.4; color: #334155;">
-                <span class="check" style="color: #0284c7; font-weight: bold;">✔</span>
-                <span>Accès à l'application PPL(A) DGAC / EASA</span>
-              </div>
-              <div class="plan-feature-item" style="display: flex; align-items: flex-start; gap: 10px; margin-bottom: 12px; font-size: 0.95rem; line-height: 1.4; color: #334155;">
-                <span class="check" style="color: #0284c7; font-weight: bold;">✔</span>
-                <span>Révisions sur smartphone, tablette et ordinateur</span>
-              </div>
-              <div class="plan-feature-item" style="display: flex; align-items: flex-start; gap: 10px; margin-bottom: 12px; font-size: 0.95rem; line-height: 1.4; color: #334155;">
-                <span class="check" style="color: #0284c7; font-weight: bold;">✔</span>
-                <span>6 mois de mises à jour</span>
-              </div>
-              <div class="plan-feature-item" style="display: flex; align-items: flex-start; gap: 10px; margin-bottom: 0; font-size: 0.95rem; line-height: 1.4; color: #a1a1aa; font-weight: normal;">
-                <span class="check" style="color: #ef4444; font-weight: bold;">✕</span>
-                <span>Espace membre (120 contenus) et bonus NON inclus</span>
-              </div>
+            <!-- Mockup Image -->
+            <div class="plan-mockup-wrapper">
+              <img
+                src="./assets/dans-application.webp"
+                width="1440"
+                height="860"
+                alt="Accès à vie à Plan de vol : lecteur de fiches et quiz"
+                class="plan-mockup-img"
+                loading="lazy"
+                decoding="async"
+              />
             </div>
 
             <!-- Price Container -->
-            <div class="plan-price-promo-container" style="text-align: center; margin-bottom: 24px;">
-              <div class="plan-price-old" style="font-size: 0.95rem; color: #64748b; margin-bottom: 2px;">Seulement :</div>
-              <div class="plan-price-box" style="justify-content: center; margin-bottom: 4px; display: flex; align-items: baseline; gap: 4px;">
-                <span class="plan-price" style="color: #0f172a; font-size: 3.4rem; font-weight: 800; line-height: 1;">17,90</span>
-                <span class="plan-currency" style="color: #0f172a; font-size: 1.8rem; font-weight: 800;">€</span>
+            <div
+              class="plan-price-promo-container"
+              style="text-align: center; margin-bottom: 16px"
+            >
+              <div
+                class="plan-price-old"
+                style="font-size: 0.95rem; color: #64748b; margin-bottom: 2px"
+              >
+                Au lieu de <del>67,00 €</del>, seulement :
               </div>
-              <div class="plan-period" style="font-size: 0.92rem; color: #475569;">
-                paiement unique
+              <div
+                class="plan-price-box"
+                style="
+                  justify-content: center;
+                  margin-bottom: 4px;
+                  display: flex;
+                  align-items: baseline;
+                  gap: 4px;
+                "
+              >
+                <span
+                  class="plan-price"
+                  style="
+                    color: #0284c7;
+                    font-size: 3.4rem;
+                    font-weight: 800;
+                    line-height: 1;
+                  "
+                  >19,90</span
+                >
+                <span
+                  class="plan-currency"
+                  style="color: #0284c7; font-size: 1.8rem; font-weight: 800"
+                  >€</span
+                >
+              </div>
+              <div
+                class="plan-period"
+                style="font-size: 0.92rem; color: #475569"
+              >
+                paiement unique <strong>· sans abonnement</strong>
               </div>
             </div>
 
-            <!-- White CTA Box Button -->
-            <div style="margin-bottom: 24px;">
-              <a href="https://pay.hotmart.com/M107864005O?checkoutMode=10" data-checkout="app" class="btn-basic-cta-box" style="width: 100%; display: block; background: #ffffff; border: 1px solid rgba(2, 132, 199, 0.15); color: #0f172a; font-family: inherit; font-size: 1.05rem; padding: 16px 20px; font-weight: 800; border-radius: 12px; box-shadow: 0 4px 12px rgba(2, 132, 199, 0.02); cursor: pointer; transition: all 0.2s ease; text-align: center; text-decoration: none; box-sizing: border-box;">
-                Obtenir l'Application Uniquement
-                <div style="font-size: 1.2rem; margin-top: 4px; font-weight: normal; line-height: 1;">→</div>
+            <!-- First CTA Button -->
+            <div style="margin-bottom: 24px">
+              <a
+                href="https://pay.hotmart.com/M107864005O?checkoutMode=10"
+                data-checkout="vie"
+                class="btn-green-cta"
+                style="
+                  display: block;
+                  width: 100%;
+                  text-align: center;
+                  box-sizing: border-box;
+                "
+              >
+                OBTENIR L'ACCÈS À VIE ↓
               </a>
             </div>
 
-            <!-- UPSELL BOX -->
-            <div class="plan-basic-upsell-box" style="background: rgba(2, 132, 199, 0.02); border: 1px solid rgba(2, 132, 199, 0.12); border-radius: 12px; padding: 18px; margin-top: 24px; text-align: left;">
-              <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 8px;">
-                <span style="background: #135f7e; color: #ffffff; font-size: 0.75rem; font-weight: 800; padding: 3px 8px; border-radius: 6px;">94%</span>
-                <span style="color: #0f172a; font-size: 0.88rem; font-weight: 800;">choisissent l'Accès à Vie</span>
+            <!-- Title of Plan -->
+            <h4
+              style="
+                font-family: var(--font-heading);
+                font-size: 1.3rem;
+                font-weight: 800;
+                color: #0f172a;
+                text-align: center;
+                margin-bottom: 20px;
+              "
+            >
+              Accès à Vie + Espace Membre
+            </h4>
+
+            <!-- Benefits List -->
+            <div class="plan-features" style="margin-bottom: 20px">
+              <div
+                class="plan-feature-item"
+                style="
+                  display: flex;
+                  align-items: flex-start;
+                  gap: 10px;
+                  margin-bottom: 12px;
+                  font-size: 0.95rem;
+                  line-height: 1.4;
+                  color: #334155;
+                "
+              >
+                <span class="check" style="color: #0284c7; font-weight: bold"
+                  >✔</span
+                >
+                <span
+                  >Application PPL(A) avec accès à vie (payez une fois, gardez
+                  pour toujours)</span
+                >
               </div>
-              <p style="font-size: 0.88rem; color: #475569; line-height: 1.4; margin: 0;">
-                Pour seulement <strong>10 € de plus</strong>, obtenez <strong>l'accès à vie à l'application</strong> + les <strong>120 contenus de l'espace membre</strong> + les 4 bonus exclusifs.
+              <div
+                class="plan-feature-item"
+                style="
+                  display: flex;
+                  align-items: flex-start;
+                  gap: 10px;
+                  margin-bottom: 12px;
+                  font-size: 0.95rem;
+                  line-height: 1.4;
+                  color: #334155;
+                "
+              >
+                <span class="check" style="color: #0284c7; font-weight: bold"
+                  >✔</span
+                >
+                <span
+                  >120 contenus visuels dans votre espace membre — le même
+                  programme, livré dans l'espace</span
+                >
+              </div>
+              <div
+                class="plan-feature-item"
+                style="
+                  display: flex;
+                  align-items: flex-start;
+                  gap: 10px;
+                  margin-bottom: 12px;
+                  font-size: 0.95rem;
+                  line-height: 1.4;
+                  color: #334155;
+                "
+              >
+                <span class="check" style="color: #0284c7; font-weight: bold"
+                  >✔</span
+                >
+                <span
+                  >Toutes les matières clés : Aérodynamique, Météo, Navigation,
+                  Instruments & Réglementation</span
+                >
+              </div>
+              <div
+                class="plan-feature-item"
+                style="
+                  display: flex;
+                  align-items: flex-start;
+                  gap: 10px;
+                  margin-bottom: 12px;
+                  font-size: 0.95rem;
+                  line-height: 1.4;
+                  color: #334155;
+                "
+              >
+                <span class="check" style="color: #0284c7; font-weight: bold"
+                  >✔</span
+                >
+                <span>Les 4 modules bonus inclus dans l'application</span>
+              </div>
+              <div
+                class="plan-feature-item"
+                style="
+                  display: flex;
+                  align-items: flex-start;
+                  gap: 10px;
+                  margin-bottom: 12px;
+                  font-size: 0.95rem;
+                  line-height: 1.4;
+                  color: #334155;
+                "
+              >
+                <span class="check" style="color: #0284c7; font-weight: bold"
+                  >✔</span
+                >
+                <span>Mises à jour futures incluses gratuitement</span>
+              </div>
+              <div
+                class="plan-feature-item"
+                style="
+                  display: flex;
+                  align-items: flex-start;
+                  gap: 10px;
+                  margin-bottom: 0;
+                  font-size: 0.95rem;
+                  line-height: 1.4;
+                  color: #334155;
+                "
+              >
+                <span class="check" style="color: #0284c7; font-weight: bold"
+                  >✔</span
+                >
+                <span>Support par e-mail prioritaire</span>
+              </div>
+            </div>
+
+            <!-- Bonus Box -->
+            <div class="plan-bonus-box">
+              <h5
+                class="plan-bonus-box-title"
+                style="
+                  color: #135f7e;
+                  font-family: var(--font-heading);
+                  font-size: 1.05rem;
+                  font-weight: 700;
+                  margin-bottom: 14px;
+                  display: flex;
+                  align-items: center;
+                  gap: 6px;
+                  margin-top: 0;
+                "
+              >
+                🎁 25,00 € de Bonus Offerts Inclus :
+              </h5>
+              <ul
+                class="plan-bonus-list"
+                style="margin: 0; padding: 0; list-style: none"
+              >
+                <li
+                  style="
+                    font-size: 0.9rem;
+                    color: #475569;
+                    line-height: 1.4;
+                    margin-bottom: 12px;
+                  "
+                >
+                  <strong
+                    style="
+                      color: #0f172a;
+                      font-weight: 800;
+                      display: block;
+                      font-size: 0.95rem;
+                      margin-bottom: 1px;
+                    "
+                    >BONUS n°1</strong
+                  >
+                  Module METAR &amp; TAF dans l'application
+                </li>
+                <li
+                  style="
+                    font-size: 0.9rem;
+                    color: #475569;
+                    line-height: 1.4;
+                    margin-bottom: 12px;
+                  "
+                >
+                  <strong
+                    style="
+                      color: #0f172a;
+                      font-weight: 800;
+                      display: block;
+                      font-size: 0.95rem;
+                      margin-bottom: 1px;
+                    "
+                    >BONUS n°2</strong
+                  >
+                  Module Calculateur de vol E6B
+                </li>
+                <li
+                  style="
+                    font-size: 0.9rem;
+                    color: #475569;
+                    line-height: 1.4;
+                    margin-bottom: 12px;
+                  "
+                >
+                  <strong
+                    style="
+                      color: #0f172a;
+                      font-weight: 800;
+                      display: block;
+                      font-size: 0.95rem;
+                      margin-bottom: 1px;
+                    "
+                    >BONUS n°3</strong
+                  >
+                  Module Questions clés du PPL(A)
+                </li>
+                <li
+                  style="
+                    font-size: 0.9rem;
+                    color: #475569;
+                    line-height: 1.4;
+                    margin-bottom: 0;
+                  "
+                >
+                  <strong
+                    style="
+                      color: #0f172a;
+                      font-weight: 800;
+                      display: block;
+                      font-size: 0.95rem;
+                      margin-bottom: 1px;
+                    "
+                    >BONUS n°4</strong
+                  >
+                  Module Instruments de vol
+                </li>
+              </ul>
+            </div>
+
+            <!-- Second CTA Button -->
+            <div>
+              <a
+                href="https://pay.hotmart.com/M107864005O?checkoutMode=10"
+                data-checkout="vie"
+                class="btn-green-cta"
+                style="
+                  display: block;
+                  width: 100%;
+                  text-align: center;
+                  box-sizing: border-box;
+                "
+              >
+                OBTENIR L'ACCÈS À VIE ↓
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ SECTION -->
+    <section class="section-padding faq-section" id="faq">
+      <div class="container">
+        <span class="section-badge badge-navy">FOIRE AUX QUESTIONS</span>
+        <h2 class="section-title">Questions Fréquemment Posées</h2>
+        <p class="section-subtitle">
+          Tout ce que vous devez savoir avant de commencer.
+        </p>
+
+        <div class="faq-container">
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>Est-ce que je reçois un accès immédiat ?</span>
+              <span class="faq-icon">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Oui. L'accès est 100% numérique et immédiat. Dès la confirmation
+                du paiement, vous recevez par e-mail l'accès à l'application.
+                Avec la formule à vie, le même e-mail ouvre aussi l'espace
+                membre et ses 120 contenus.
               </p>
-              <a href="#plano-complet" class="upsell-link" style="color: #0284c7; font-weight: 800; text-decoration: underline; display: block; margin-top: 8px; font-family: var(--font-heading);">Voir l'Accès à Vie + Espace Membre ↓</a>
-            </div>
-          </div>
-        </div>
-
-        <!-- COMPLETE PLAN -->
-        <div class="pricing-card featured" id="plano-completo" style="display: flex; flex-direction: column; justify-content: space-between;">
-          <div class="featured-badge">⭐ LE PLUS POPULAIRE</div>
-          
-          <!-- Small Label -->
-          <div style="text-align: center; margin-bottom: 12px; margin-top: 10px;">
-            <span class="plan-capsule-badge">Formule à Vie</span>
-          </div>
-
-          <!-- Mockup Image -->
-          <div class="plan-mockup-wrapper">
-            <img src="./assets/dans-application.webp" width="1440" height="860" alt="Accès à vie à Plan de vol : lecteur de fiches et quiz" class="plan-mockup-img" loading="lazy" decoding="async" />
-          </div>
-
-          <!-- Price Container -->
-          <div class="plan-price-promo-container" style="text-align: center; margin-bottom: 16px;">
-            <div class="plan-price-old" style="font-size: 0.95rem; color: #64748b; margin-bottom: 2px;">Au lieu de <del>67,00 €</del>, seulement :</div>
-            <div class="plan-price-box" style="justify-content: center; margin-bottom: 4px; display: flex; align-items: baseline; gap: 4px;">
-              <span class="plan-price" style="color: #0284c7; font-size: 3.4rem; font-weight: 800; line-height: 1;">27,90</span>
-              <span class="plan-currency" style="color: #0284c7; font-size: 1.8rem; font-weight: 800;">€</span>
-            </div>
-            <div class="plan-period" style="font-size: 0.92rem; color: #475569;">
-              paiement unique <strong>· sans abonnement</strong>
             </div>
           </div>
 
-          <!-- First CTA Button -->
-          <div style="margin-bottom: 24px;">
-            <a href="https://pay.hotmart.com/M107864005O?checkoutMode=10" data-checkout="vie" class="btn-green-cta" style="display: block; width: 100%; text-align: center; box-sizing: border-box;">
-              OBTENIR L'ACCÈS À VIE ↓
-            </a>
-          </div>
-
-          <!-- Title of Plan -->
-          <h4 style="font-family: var(--font-heading); font-size: 1.3rem; font-weight: 800; color: #0f172a; text-align: center; margin-bottom: 20px;">
-            Accès à Vie + Espace Membre
-          </h4>
-
-          <!-- Benefits List -->
-          <div class="plan-features" style="margin-bottom: 20px;">
-            <div class="plan-feature-item" style="display: flex; align-items: flex-start; gap: 10px; margin-bottom: 12px; font-size: 0.95rem; line-height: 1.4; color: #334155;">
-              <span class="check" style="color: #0284c7; font-weight: bold;">✔</span>
-              <span>Application PPL(A) avec accès à vie (payez une fois, gardez pour toujours)</span>
-            </div>
-            <div class="plan-feature-item" style="display: flex; align-items: flex-start; gap: 10px; margin-bottom: 12px; font-size: 0.95rem; line-height: 1.4; color: #334155;">
-              <span class="check" style="color: #0284c7; font-weight: bold;">✔</span>
-              <span>120 contenus visuels dans votre espace membre — le même programme, livré dans l'espace</span>
-            </div>
-            <div class="plan-feature-item" style="display: flex; align-items: flex-start; gap: 10px; margin-bottom: 12px; font-size: 0.95rem; line-height: 1.4; color: #334155;">
-              <span class="check" style="color: #0284c7; font-weight: bold;">✔</span>
-              <span>Toutes les matières clés : Aérodynamique, Météo, Navigation, Instruments & Réglementation</span>
-            </div>
-            <div class="plan-feature-item" style="display: flex; align-items: flex-start; gap: 10px; margin-bottom: 12px; font-size: 0.95rem; line-height: 1.4; color: #334155;">
-              <span class="check" style="color: #0284c7; font-weight: bold;">✔</span>
-              <span>Les 4 modules bonus inclus dans l'application</span>
-            </div>
-            <div class="plan-feature-item" style="display: flex; align-items: flex-start; gap: 10px; margin-bottom: 12px; font-size: 0.95rem; line-height: 1.4; color: #334155;">
-              <span class="check" style="color: #0284c7; font-weight: bold;">✔</span>
-              <span>Mises à jour futures incluses gratuitement</span>
-            </div>
-            <div class="plan-feature-item" style="display: flex; align-items: flex-start; gap: 10px; margin-bottom: 0; font-size: 0.95rem; line-height: 1.4; color: #334155;">
-              <span class="check" style="color: #0284c7; font-weight: bold;">✔</span>
-              <span>Support par e-mail prioritaire</span>
+          <div class="faq-item">
+            <button class="faq-question">
+              <span>L'application fonctionne-t-elle sur mon téléphone ?</span>
+              <span class="faq-icon">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Oui. L'application est prévue pour le téléphone, la tablette et
+                l'ordinateur. Les 120 contenus de l'espace membre (formule à
+                vie) se consultent dans le même accès, sans rien installer de
+                plus.
+              </p>
             </div>
           </div>
 
-          <!-- Bonus Box -->
-          <div class="plan-bonus-box">
-            <h5 class="plan-bonus-box-title" style="color: #135f7e; font-family: var(--font-heading); font-size: 1.05rem; font-weight: 700; margin-bottom: 14px; display: flex; align-items: center; gap: 6px; margin-top: 0;">
-              🎁 25,00 € de Bonus Offerts Inclus :
-            </h5>
-            <ul class="plan-bonus-list" style="margin: 0; padding: 0; list-style: none;">
-              <li style="font-size: 0.9rem; color: #475569; line-height: 1.4; margin-bottom: 12px;">
-                <strong style="color: #0f172a; font-weight: 800; display: block; font-size: 0.95rem; margin-bottom: 1px;">BONUS n°1</strong> Module METAR &amp; TAF dans l'application
-              </li>
-              <li style="font-size: 0.9rem; color: #475569; line-height: 1.4; margin-bottom: 12px;">
-                <strong style="color: #0f172a; font-weight: 800; display: block; font-size: 0.95rem; margin-bottom: 1px;">BONUS n°2</strong> Module Calculateur de vol E6B
-              </li>
-              <li style="font-size: 0.9rem; color: #475569; line-height: 1.4; margin-bottom: 12px;">
-                <strong style="color: #0f172a; font-weight: 800; display: block; font-size: 0.95rem; margin-bottom: 1px;">BONUS n°3</strong> Module Questions clés du PPL(A)
-              </li>
-              <li style="font-size: 0.9rem; color: #475569; line-height: 1.4; margin-bottom: 0;">
-                <strong style="color: #0f172a; font-weight: 800; display: block; font-size: 0.95rem; margin-bottom: 1px;">BONUS n°4</strong> Module Instruments de vol
-              </li>
-            </ul>
+          <div class="faq-item">
+            <button class="faq-question">
+              <span
+                >Ce contenu est-il conforme au programme PPL(A) DGAC / EASA
+                ?</span
+              >
+              <span class="faq-icon">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Oui ! Le contenu couvre l'ensemble des connaissances
+                fondamentales requises pour le brevet de pilote privé avion
+                PPL(A) selon les standards DGAC / EASA : Principes du vol &
+                Aérodynamique, Météorologie aéronautique, Navigation VFR,
+                Instruments de bord, Systèmes avion, Masse & centrage et
+                Réglementation SERA / EASA.
+              </p>
+            </div>
           </div>
 
-          <!-- Second CTA Button -->
-          <div>
-            <a href="https://pay.hotmart.com/M107864005O?checkoutMode=10" data-checkout="vie" class="btn-green-cta" style="display: block; width: 100%; text-align: center; box-sizing: border-box;">
-              OBTENIR L'ACCÈS À VIE ↓
-            </a>
+          <div class="faq-item">
+            <button class="faq-question">
+              <span
+                >Faut-il avoir des connaissances préalables en aéronautique pour
+                utiliser l'application ?</span
+              >
+              <span class="faq-icon">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Pas du tout. L'application a été conçue selon une approche
+                visuelle progressive et intuitive. Elle convient aussi bien aux
+                débutants qui démarrent la théorie à zéro qu'aux élèves-pilotes
+                qui veulent consolider rapidement leurs acquis.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <span
+                >En quoi l'application accélère-t-elle mon apprentissage ?</span
+              >
+              <span class="faq-icon">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                L'application découpe les notions complexes en leçons courtes,
+                avec des écrans codés par couleur. Cela active la mémoire
+                visuelle, réduit la fatigue d'étude et permet de revoir un point
+                clé juste avant un briefing ou un QCM.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <span
+                >S'agit-il d'un paiement unique ou d'un abonnement mensuel
+                ?</span
+              >
+              <span class="faq-icon">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Les deux formules sont un paiement unique : aucun abonnement et
+                aucuns frais cachés. L'application à 9,90 € inclut 6 mois de
+                mises à jour. L'accès à vie à 19,90 € garde l'application pour
+                toujours et ouvre les 120 contenus de l'espace membre.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-question">
+              <span
+                >Que se passe-t-il si cela ne me convient pas ? Y a-t-il une
+                garantie ?</span
+              >
+              <span class="faq-icon">▼</span>
+            </button>
+            <div class="faq-answer">
+              <p>
+                Nous offrons une garantie satisfait ou remboursé de 7 jours à
+                100%. Si l'application ne vous aide pas à progresser dans votre
+                apprentissage du PPL(A), contactez-nous dans les 7 jours pour un
+                remboursement intégral.
+              </p>
+            </div>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- FAQ SECTION -->
-  <section class="section-padding faq-section" id="faq">
-    <div class="container">
-      <span class="section-badge badge-navy">FOIRE AUX QUESTIONS</span>
-      <h2 class="section-title">Questions Fréquemment Posées</h2>
-      <p class="section-subtitle">Tout ce que vous devez savoir avant de commencer.</p>
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <h2 class="footer-title">
+          Commencez dès aujourd'hui à maîtriser les concepts clés du PPL(A) avec
+          une méthode plus rapide, claire et visuelle.
+        </h2>
 
-      <div class="faq-container">
-        <div class="faq-item">
-          <button class="faq-question">
-            <span>Est-ce que je reçois un accès immédiat ?</span>
-            <span class="faq-icon">▼</span>
-          </button>
-          <div class="faq-answer">
-            <p>Oui. L'accès est 100% numérique et immédiat. Dès la confirmation du paiement, vous recevez par e-mail l'accès à l'application. Avec la formule à vie, le même e-mail ouvre aussi l'espace membre et ses 120 contenus.</p>
+        <a href="#oferta" class="btn-gold">
+          <span>OBTENIR MON ACCÈS IMMÉDIAT MAINTENANT</span>
+        </a>
+
+        <div class="footer-seals">
+          <div class="seal-item">🔒 Cryptage SSL 256-Bit</div>
+          <div class="seal-item">
+            🛡️ Garantie 7 Jours Satisfait ou Remboursé
           </div>
+          <div class="seal-item">⚡ Livraison Numérique Immédiate</div>
         </div>
 
-        <div class="faq-item">
-          <button class="faq-question">
-            <span>L'application fonctionne-t-elle sur mon téléphone ?</span>
-            <span class="faq-icon">▼</span>
-          </button>
-          <div class="faq-answer">
-            <p>Oui. L'application est prévue pour le téléphone, la tablette et l'ordinateur. Les 120 contenus de l'espace membre (formule à vie) se consultent dans le même accès, sans rien installer de plus.</p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            <span>Ce contenu est-il conforme au programme PPL(A) DGAC / EASA ?</span>
-            <span class="faq-icon">▼</span>
-          </button>
-          <div class="faq-answer">
-            <p>Oui ! Le contenu couvre l'ensemble des connaissances fondamentales requises pour le brevet de pilote privé avion PPL(A) selon les standards DGAC / EASA : Principes du vol & Aérodynamique, Météorologie aéronautique, Navigation VFR, Instruments de bord, Systèmes avion, Masse & centrage et Réglementation SERA / EASA.</p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            <span>Faut-il avoir des connaissances préalables en aéronautique pour utiliser l'application ?</span>
-            <span class="faq-icon">▼</span>
-          </button>
-          <div class="faq-answer">
-            <p>Pas du tout. L'application a été conçue selon une approche visuelle progressive et intuitive. Elle convient aussi bien aux débutants qui démarrent la théorie à zéro qu'aux élèves-pilotes qui veulent consolider rapidement leurs acquis.</p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            <span>En quoi l'application accélère-t-elle mon apprentissage ?</span>
-            <span class="faq-icon">▼</span>
-          </button>
-          <div class="faq-answer">
-            <p>L'application découpe les notions complexes en leçons courtes, avec des écrans codés par couleur. Cela active la mémoire visuelle, réduit la fatigue d'étude et permet de revoir un point clé juste avant un briefing ou un QCM.</p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            <span>S'agit-il d'un paiement unique ou d'un abonnement mensuel ?</span>
-            <span class="faq-icon">▼</span>
-          </button>
-          <div class="faq-answer">
-            <p>Les deux formules sont un paiement unique : aucun abonnement et aucuns frais cachés. L'application à 17,90 € inclut 6 mois de mises à jour. L'accès à vie à 27,90 € garde l'application pour toujours et ouvre les 120 contenus de l'espace membre.</p>
-          </div>
-        </div>
-
-        <div class="faq-item">
-          <button class="faq-question">
-            <span>Que se passe-t-il si cela ne me convient pas ? Y a-t-il une garantie ?</span>
-            <span class="faq-icon">▼</span>
-          </button>
-          <div class="faq-answer">
-            <p>Nous offrons une garantie satisfait ou remboursé de 7 jours à 100%. Si l'application ne vous aide pas à progresser dans votre apprentissage du PPL(A), contactez-nous dans les 7 jours pour un remboursement intégral.</p>
-          </div>
+        <div class="footer-copy">
+          <p>
+            © 2026 Application Pilote Privé – PPL(A) DGAC / EASA. Tous droits
+            réservés.
+          </p>
         </div>
       </div>
-    </div>
-  </section>
+    </footer>
 
-  <!-- FOOTER -->
-  <footer class="footer">
-    <div class="container">
-      <h2 class="footer-title">
-        Commencez dès aujourd'hui à maîtriser les concepts clés du PPL(A) avec une méthode plus rapide, claire et visuelle.
-      </h2>
-
-      <a href="#oferta" class="btn-gold">
-        <span>OBTENIR MON ACCÈS IMMÉDIAT MAINTENANT</span>
-      </a>
-
-      <div class="footer-seals">
-        <div class="seal-item">🔒 Cryptage SSL 256-Bit</div>
-        <div class="seal-item">🛡️ Garantie 7 Jours Satisfait ou Remboursé</div>
-        <div class="seal-item">⚡ Livraison Numérique Immédiate</div>
-      </div>
-
-      <div class="footer-copy">
-        <p>© 2026 Application Pilote Privé – PPL(A) DGAC / EASA. Tous droits réservés.</p>
-      </div>
-    </div>
-  </footer>
-
-  <script src="./assets/app.js?v=62"></script>
-</body>
+    <script src="./assets/app.js?v=67"></script>
+  </body>
 </html>

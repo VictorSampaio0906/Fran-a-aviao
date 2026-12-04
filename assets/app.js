@@ -159,4 +159,92 @@ document.addEventListener('DOMContentLoaded', () => {
       bonusGrid.appendChild(cardElement);
     });
   }
+
+  // 7. Comparison slider — PDF classique vs espace membre
+  document.querySelectorAll('[data-cmp]').forEach((root) => {
+    const frame = root.querySelector('.cmp-frame');
+    if (!frame) return;
+
+    let pos = 50;
+    let dragging = false;
+    let userMoved = false;
+
+    const setPos = (value) => {
+      pos = Math.min(100, Math.max(0, value));
+      frame.style.setProperty('--pos', String(pos));
+      const shown = Math.round(pos);
+      frame.setAttribute('aria-valuenow', String(shown));
+      frame.setAttribute('aria-valuetext', 'Manuel PDF visible à ' + shown + ' pour cent, espace membre sur le reste');
+    };
+
+    const syncWidth = () => {
+      frame.style.setProperty('--cmp-w', frame.clientWidth + 'px');
+    };
+
+    const placeHandle = () => {
+      syncWidth();
+      if (!userMoved) setPos(50);
+    };
+
+    const fromClientX = (clientX) => {
+      const rect = frame.getBoundingClientRect();
+      if (!rect.width) return;
+      setPos(((clientX - rect.left) / rect.width) * 100);
+    };
+
+    syncWidth();
+    placeHandle();
+
+    if ('ResizeObserver' in window) {
+      const ro = new ResizeObserver(placeHandle);
+      ro.observe(frame);
+    } else {
+      window.addEventListener('resize', placeHandle);
+    }
+
+    frame.addEventListener('pointerdown', (event) => {
+      userMoved = true;
+      dragging = true;
+      frame.classList.add('is-dragging', 'was-used');
+      try { frame.setPointerCapture(event.pointerId); } catch (err) {}
+      fromClientX(event.clientX);
+    });
+
+    frame.addEventListener('pointermove', (event) => {
+      if (!dragging) return;
+      fromClientX(event.clientX);
+    });
+
+    const endDrag = () => {
+      dragging = false;
+      frame.classList.remove('is-dragging');
+    };
+
+    frame.addEventListener('pointerup', endDrag);
+    frame.addEventListener('pointercancel', endDrag);
+
+    frame.addEventListener('keydown', (event) => {
+      const step = event.shiftKey ? 12 : 4;
+      if (event.key === 'ArrowLeft' || event.key === 'ArrowDown') {
+        event.preventDefault();
+        userMoved = true;
+        frame.classList.add('was-used');
+        setPos(pos - step);
+      } else if (event.key === 'ArrowRight' || event.key === 'ArrowUp') {
+        event.preventDefault();
+        userMoved = true;
+        frame.classList.add('was-used');
+        setPos(pos + step);
+      } else if (event.key === 'Home') {
+        event.preventDefault();
+        userMoved = true;
+        setPos(0);
+      } else if (event.key === 'End') {
+        event.preventDefault();
+        userMoved = true;
+        setPos(100);
+      }
+    });
+  });
 });
+
